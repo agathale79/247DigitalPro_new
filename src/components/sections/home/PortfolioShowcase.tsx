@@ -107,12 +107,22 @@ function PortfolioCard({
       transition={{ duration: 0.4, delay: index * 0.1 }}
     >
       {item.href ? (
-        <Link
-          href={item.href}
-          className="group block overflow-hidden rounded-2xl border border-border bg-white transition-all duration-300 hover:shadow-lg"
-        >
-          {cardContent}
-        </Link>
+        item.staticPage ? (
+          // Static case study pages live in /public, so they need a normal link.
+          <a
+            href={item.href}
+            className="group block overflow-hidden rounded-2xl border border-border bg-white transition-all duration-300 hover:shadow-lg"
+          >
+            {cardContent}
+          </a>
+        ) : (
+          <Link
+            href={item.href}
+            className="group block overflow-hidden rounded-2xl border border-border bg-white transition-all duration-300 hover:shadow-lg"
+          >
+            {cardContent}
+          </Link>
+        )
       ) : (
         <div className="group overflow-hidden rounded-2xl border border-border bg-white transition-all duration-300 hover:shadow-lg">
           {cardContent}
