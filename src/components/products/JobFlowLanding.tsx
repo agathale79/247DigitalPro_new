@@ -35,7 +35,7 @@ import {
   jobflowStages,
   jobflowVideo,
   type JobFlowStage,
-} from "@/data/jobflow";
+} from "@/data/jobflow-landing";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   "credit-card": CreditCard,

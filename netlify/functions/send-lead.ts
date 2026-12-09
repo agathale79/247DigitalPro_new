@@ -104,6 +104,8 @@ export const handler: Handler = async (event: HandlerEvent) => {
   });
 
   try {
+    
+    
     await transporter.sendMail({
       from: `"247 Digital Pro Website" <${SMTP_USER}>`,
       to: SMTP_TO || SMTP_USER,

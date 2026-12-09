@@ -18,6 +18,7 @@ import { Button } from "@/components/ui/Button";
 import { useStrategyCall } from "@/components/layout/StrategyCallPopup";
 import { brandVoice } from "@/config/brand";
 import { products, type ProductItem } from "@/data/products";
+import { JobFlowSpotlight } from "@/components/sections/products/jobflow/JobFlowSpotlight";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   users: Users,
@@ -394,6 +395,11 @@ export default function ProductsPage() {
         </div>
       </section>
 
+      {/* ========== FEATURED: JOBFLOW ========== */}
+      <section className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-16">
+        <JobFlowSpotlight />
+      </section>
+
       {/* ========== STICKY HEADING + SCROLLABLE CARDS ========== */}
       <section id="products" className="relative lg:grid lg:grid-cols-12 lg:gap-8 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-32">
         {/* Sticky heading - pinned on top (mobile) / left (desktop) */}
@@ -452,35 +458,6 @@ export default function ProductsPage() {
             ))}
           </div>
         </div>
-      </section>
-
-      {/* ========== FEATURED: JOBFLOW ========== */}
-      <section className="mx-auto max-w-7xl px-4 pb-16 pt-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="flex flex-col gap-6 rounded-2xl border border-border bg-linear-to-br from-pale-blue/50 via-white to-brand-mint/40 p-8 sm:p-10 lg:flex-row lg:items-center lg:justify-between"
-        >
-          <div className="max-w-2xl">
-            <p className="text-overline mb-2">Featured product</p>
-            <h2 className="font-heading text-2xl font-bold text-wordmark sm:text-3xl">
-              JobFlow: one flexible system from first inquiry to final invoice
-            </h2>
-            <p className="mt-3 text-slate">
-              Lead management, follow-ups, quotes, sales orders, invoicing, and
-              production tracking in one place, built around your workflow.
-            </p>
-          </div>
-          <Button
-            href="/products/jobflow"
-            variant="primary"
-            size="lg"
-            icon={<ArrowRight className="h-4 w-4" />}
-          >
-            Explore JobFlow
-          </Button>
-        </motion.div>
       </section>
 
       {/* ========== BOTTOM CTA ========== */}

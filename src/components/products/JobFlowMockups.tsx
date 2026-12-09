@@ -7,7 +7,7 @@ import {
   MessageSquare,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
-import type { JobFlowStage } from "@/data/jobflow";
+import type { JobFlowStage } from "@/data/jobflow-landing";
 
 /*
  * Illustrative JobFlow screens. Everything shown here is fictional sample data,

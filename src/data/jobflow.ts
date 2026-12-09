@@ -1,188 +1,196 @@
-export const jobflowVideo = {
-  id: "Ne1RWksbr3c",
-  title:
-    "Never Lose Another Lead: How JobFlow Manages Leads From First Contact to Quote",
-  watchUrl: "https://www.youtube.com/watch?v=Ne1RWksbr3c",
-  channelUrl: "https://www.youtube.com/@247digitalpro",
-} as const;
+/**
+ * JobFlow product page content.
+ *
+ * Rules (agreed with the product owner):
+ * - The launch client stays fully anonymous: no name, pricing, or real volumes.
+ * - `highlights`, `process`, and `integrations` describe only what is live today.
+ * - Anything not yet built belongs in `roadmap`, which the page labels as planned.
+ */
 
-export interface JobFlowProblem {
-  title: string;
-  description: string;
-  icon: string;
+export const jobflowMeta = {
+  name: "JobFlow",
+  tagline: "From first lead to finished job, in one system.",
+  description:
+    "JobFlow is a lead-to-production system for service businesses. Every lead lands in one queue, follow-ups run on a schedule, site visits go on the calendar, and each job is tracked stage by stage through to cost close-out.",
+  demoCta: "Request a Demo",
+};
+
+export interface JobFlowPainPoint {
+  before: string;
+  after: string;
 }
 
-export const jobflowProblems: JobFlowProblem[] = [
+export const painPoints: JobFlowPainPoint[] = [
   {
-    title: "Too many subscriptions",
-    description:
-      "Businesses pay monthly fees for multiple software platforms to manage different functions.",
-    icon: "credit-card",
+    before: "Leads arrive by Facebook, Angi, web form and phone, and live in different inboxes.",
+    after: "Every lead lands in one queue automatically, tagged with its source.",
   },
   {
-    title: "Paying for unused features",
-    description:
-      "Expensive CRM systems often include bundled features that businesses don't need or use, yet they continue paying for them.",
-    icon: "layers",
+    before: "Follow-ups depend on someone remembering to call back.",
+    after: "A set follow-up cadence of calls, emails, and callback dates, with nothing left to memory.",
   },
   {
-    title: "Disconnected systems",
-    description:
-      "Information is scattered across different platforms, spreadsheets, and emails, making it difficult to manage the entire customer journey.",
-    icon: "unplug",
+    before: "Sales and the shop track jobs in separate spreadsheets.",
+    after: "Approved work moves to a shared production board the whole team sees live.",
   },
   {
-    title: "Inefficient workflows",
-    description:
-      "Employees spend valuable time entering the same information multiple times, switching between systems, and manually following up.",
-    icon: "repeat",
-  },
-  {
-    title: "Limited flexibility",
-    description:
-      "Generic software forces businesses to adapt their processes to the platform instead of allowing the platform to adapt to their business.",
-    icon: "puzzle",
-  },
-  {
-    title: "Lack of visibility",
-    description:
-      "Owners and managers struggle to see the complete picture, from the first customer inquiry to the final completed job.",
-    icon: "eye-off",
+    before: "Nobody knows which lead source pays off, or what a job actually cost.",
+    after: "Source attribution, pipeline reports, and cost close-out on every completed job.",
   },
 ];
 
-export interface JobFlowModule {
+export interface JobFlowHighlight {
+  icon: string;
   title: string;
   description: string;
-  icon: string;
 }
 
-export const jobflowModules: JobFlowModule[] = [
+export const highlights: JobFlowHighlight[] = [
   {
-    title: "Lead management and automated customer follow-ups",
+    icon: "inbox",
+    title: "Every lead in one queue",
     description:
-      "Capture every inquiry in one place and let automated follow-ups keep leads warm, so no opportunity slips through the cracks.",
-    icon: "target",
+      "Facebook Lead Ads, Angi, your website form and internal forms feed a single review queue. Approve good leads and set spam aside in a click.",
   },
   {
-    title: "Customer communication and task tracking",
+    icon: "phone",
+    title: "Follow-up that doesn't slip",
     description:
-      "Keep conversations and to-dos tied to the customer, so your team always knows what happens next and who owns it.",
-    icon: "messages",
+      "A structured cadence: first call within 24 hours, then an automatic email and a dated task after each missed call, for up to three attempts.",
   },
   {
-    title: "Pricing and quote management",
+    icon: "calendar",
+    title: "Callbacks and site visits on the calendar",
     description:
-      "Build accurate quotes from your own pricing and keep every quote connected to the customer and the job.",
+      "Booking a site visit creates a Google Calendar event, and rescheduling updates it. Leads who ask to be called back later come back automatically on the date.",
+  },
+  {
+    icon: "kanban",
+    title: "Stage-by-stage production board",
+    description:
+      "Sold jobs move onto a 13-stage production board. Each stage is marked to do, in progress, complete, on hold, or not needed.",
+  },
+  {
     icon: "calculator",
+    title: "Job costing and margins",
+    description:
+      "Close out each completed job with its actual costs, so you can see the real margin on the work you did.",
   },
   {
-    title: "Sales orders and invoicing",
+    icon: "chart",
+    title: "Reports that answer real questions",
     description:
-      "Turn approved quotes into sales orders and invoices without typing the same details again.",
-    icon: "receipt",
+      "Ten built-in reports, including lead-source attribution, quotes sent, follow-ups, lost leads and on-hold jobs, all exportable to CSV.",
   },
   {
-    title: "Production and job tracking",
+    icon: "shield",
+    title: "The right access for each person",
     description:
-      "See every active job, its current stage, and what is next, from the first measurement to the finished install.",
-    icon: "clipboard",
+      "Roles and departments keep sales and production in their own lanes. Access rules are enforced by the database, not just hidden in the menu.",
+  },
+  {
+    icon: "history",
+    title: "Full history with one-click undo",
+    description:
+      "Every change is recorded. If something is edited by mistake, restore the earlier version in a click.",
   },
 ];
 
-export interface JobFlowStage {
-  id: "lead" | "follow-up" | "quote" | "order" | "production" | "invoice";
-  label: string;
+export interface JobFlowStep {
   title: string;
   description: string;
-  points: string[];
-  icon: string;
 }
 
-export const jobflowStages: JobFlowStage[] = [
+export const process: JobFlowStep[] = [
+  { title: "Capture", description: "Leads arrive from every channel into one queue." },
+  { title: "Review", description: "Approve good leads, reject spam or out-of-area requests." },
+  { title: "Follow up", description: "Calls, automatic emails, and callback dates, on a schedule." },
+  { title: "Visit & quote", description: "Book the site visit on the calendar and track the quote." },
+  { title: "Produce", description: "The job moves stage by stage across the production board." },
+  { title: "Close out", description: "Record actual costs and see the margin on every job." },
+];
+
+/** Hero animation: the path one sample job takes through JobFlow today. */
+export const heroStages = [
+  "Lead captured",
+  "Approved",
+  "Followed up",
+  "Visit booked",
+  "Quote sent",
+  "In production",
+  "Completed",
+];
+
+export const integrations = [
+  { name: "Zapier", detail: "Brings leads in from any source" },
+  { name: "Google Calendar", detail: "Site visits and reschedules" },
+  { name: "Third-party CRMs", detail: "Records created automatically on approval" },
+  { name: "Email", detail: "Automatic follow-up emails" },
+];
+
+export interface JobFlowRoadmapGroup {
+  title: string;
+  items: string[];
+}
+
+export const roadmap: JobFlowRoadmapGroup[] = [
   {
-    id: "lead",
-    label: "Lead",
-    title: "Capture every inquiry",
-    description:
-      "Every new inquiry lands in one place with the customer's details, so nothing gets lost between inboxes, spreadsheets, and sticky notes.",
-    points: [
-      "One home for every new lead",
-      "Customer details captured once",
-      "Know who is new, who is waiting, and who needs a reply",
+    title: "Customers & collaboration",
+    items: [
+      "Customer records with contacts and a full activity timeline",
+      "Notes and assignable, dated tasks on every lead, quote, and order",
+      "A personal \"My Tasks\" view with overdue flags",
     ],
-    icon: "target",
   },
   {
-    id: "follow-up",
-    label: "Follow-up",
-    title: "Follow up automatically",
-    description:
-      "Automated customer follow-ups keep leads warm, while conversations and tasks stay attached to the customer.",
-    points: [
-      "Automated customer follow-ups",
-      "Communication history in one place",
-      "Tasks assigned, tracked, and never forgotten",
+    title: "Pricing & quotes",
+    items: [
+      "Your pricing rules built in as editable price books",
+      "A quote builder with live totals and versions",
+      "Branded quote PDFs, emailed in one click",
+      "Online quote approval for customers",
     ],
-    icon: "messages",
   },
   {
-    id: "quote",
-    label: "Quote",
-    title: "Price and quote with confidence",
-    description:
-      "Build quotes from your own pricing and keep every quote tied to the customer, so the next step is always clear.",
-    points: [
-      "Pricing and quote management",
-      "Quotes linked to the customer record",
-      "Approved quotes move forward without re-entry",
+    title: "Orders, invoicing & payments",
+    items: [
+      "An accepted quote becomes an order and a job, with no re-typing",
+      "Deposit, progress, and final invoices with payment tracking",
+      "Accounts-receivable aging: who owes what, and for how long",
+      "QuickBooks sync and online card payments",
     ],
-    icon: "calculator",
-  },
-  {
-    id: "order",
-    label: "Sales order",
-    title: "Turn approvals into sales orders",
-    description:
-      "When a customer says yes, the quote becomes a sales order with the details already filled in.",
-    points: [
-      "Sales orders created from approved quotes",
-      "Details carried over, never re-keyed",
-      "One record from first inquiry to order",
-    ],
-    icon: "file-check",
-  },
-  {
-    id: "production",
-    label: "Production",
-    title: "Track every job through production",
-    description:
-      "See every active job and its current stage in one live view, so you know what is in progress, what is waiting, and what is next.",
-    points: [
-      "Live view of every active job",
-      "Each job's current stage at a glance",
-      "Spot bottlenecks before they become delays",
-    ],
-    icon: "clipboard",
-  },
-  {
-    id: "invoice",
-    label: "Invoice",
-    title: "Invoice and close out the job",
-    description:
-      "Invoice from the same record you have been working in all along, and see how each completed job performed.",
-    points: [
-      "Sales orders and invoicing in one flow",
-      "Payment status in one place",
-      "A clear picture from first inquiry to final job",
-    ],
-    icon: "receipt",
   },
 ];
 
-export const jobflowPromises = [
-  "One system instead of many",
-  "No paying for unused features",
-  "Adapts to your workflow",
-  "Visibility from inquiry to invoice",
-] as const;
+export interface JobFlowFaq {
+  question: string;
+  answer: string;
+}
+
+export const faqs: JobFlowFaq[] = [
+  {
+    question: "Who is JobFlow for?",
+    answer:
+      "Service businesses that sell, schedule, and deliver jobs, such as contractors, installers, and trades. It suits teams where sales and production need to share the same view of the work.",
+  },
+  {
+    question: "Is JobFlow running in a real business today?",
+    answer:
+      "Yes. JobFlow runs the day-to-day lead pipeline, follow-ups, and production tracking for an installation business, with sales and production teams using it live.",
+  },
+  {
+    question: "Can it work with the lead sources we already use?",
+    answer:
+      "Yes. Leads come in through Zapier, so Facebook Lead Ads, Angi, website forms, and most other sources can feed the same queue.",
+  },
+  {
+    question: "Does it work on phones and tablets?",
+    answer:
+      "Yes. JobFlow is a web app, so your team can use it in the office, in the shop, or on site from any modern browser.",
+  },
+  {
+    question: "How do we get started?",
+    answer:
+      "Request a demo. We'll walk through your current lead and job process and show you how JobFlow would fit it.",
+  },
+];
