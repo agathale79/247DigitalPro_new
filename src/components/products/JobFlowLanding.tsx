@@ -284,23 +284,23 @@ function StatementBand() {
 function StopPayingSection({ onRequestDemo }: { onRequestDemo: () => void }) {
   return (
     <section className="bg-white py-16 md:py-24">
-      <Container className="max-w-3xl text-center">
-        <motion.div {...reveal}>
-          <p className="text-overline mb-4" style={{ color: "var(--primary)" }}>
-            Why JobFlow
-          </p>
-          <h2 className="font-heading text-[clamp(1.75rem,4vw,2.75rem)] font-bold leading-tight text-wordmark">
+      <Container>
+        <motion.div
+          {...reveal}
+          className="surface-dark mx-auto max-w-3xl rounded-2xl border border-white/15 bg-deep-navy px-6 py-10 text-center shadow-[0_12px_40px_rgba(15,30,48,0.18)] sm:px-12 sm:py-12"
+        >
+          <h2 className="font-heading text-2xl font-bold leading-snug sm:text-3xl">
             {
               "Stop paying for multiple platforms and features your business doesn't use."
             }
           </h2>
-          <p className="mx-auto mt-5 max-w-2xl text-lead text-slate">
+          <p className="mx-auto mt-4 max-w-xl text-white/80">
             JobFlow brings your business operations together in one flexible
             platform, customized around the way your business works.
           </p>
-          <div className="mt-8 flex justify-center">
+          <div className="mt-7 flex justify-center">
             <Button
-              variant="primary"
+              variant="mint"
               size="lg"
               onClick={onRequestDemo}
               icon={<ArrowRight className="h-4 w-4" />}
