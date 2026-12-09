@@ -19,6 +19,9 @@ function PortfolioCard({
   index: number;
 }) {
   const [imageError, setImageError] = useState(false);
+  const showImage = Boolean(project.image) && !imageError;
+  // Static case study pages live in /public, so they need a normal link.
+  const CardLink = project.staticPage ? "a" : Link;
 
   return (
     <motion.div
@@ -28,18 +31,21 @@ function PortfolioCard({
       transition={{ duration: 0.45, delay: index * 0.08 }}
       className="h-full"
     >
-      <Link
+      <CardLink
         href={project.href}
         className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-white shadow-[0_2px_20px_rgba(30,90,152,0.06)] transition-all duration-500 hover:border-primary/30 hover:shadow-[0_8px_40px_rgba(30,90,152,0.12)]"
       >
       <div className="relative h-48 overflow-hidden sm:h-56">
-        {!imageError && (
+        {!showImage && (
+          <div className="absolute inset-0 bg-linear-to-br from-deep-navy via-wordmark to-primary" />
+        )}
+        {showImage && (
           <Image
-            src={project.image}
+            src={project.image!}
             alt={project.title}
             fill
             className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
-            sizes="(max-width: 640px) 100vw, 50vw"
+            sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
             onError={() => setImageError(true)}
           />
         )}
@@ -52,7 +58,10 @@ function PortfolioCard({
         </div>
 
         <div className="absolute bottom-5 left-5 right-5 z-10 flex items-end justify-between gap-3">
-          <p className="font-heading text-xs font-bold uppercase tracking-[0.15em] text-white/80">
+          <p
+            className="font-heading text-xs font-bold uppercase tracking-[0.15em]"
+            style={{ color: "rgba(255,255,255,0.9)" }}
+          >
             {project.client}
           </p>
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-sm transition-colors group-hover:bg-white group-hover:text-primary">
@@ -90,7 +99,7 @@ function PortfolioCard({
           <span className="text-xs text-slate">{project.metricLabel}</span>
         </div>
       </div>
-      </Link>
+      </CardLink>
     </motion.div>
   );
 }
@@ -157,7 +166,7 @@ export default function PortfolioPage() {
             </h2>
           </div>
 
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4 md:gap-8">
             {portfolioProjects.map((project, index) => (
               <PortfolioCard key={project.title} project={project} index={index} />
             ))}
