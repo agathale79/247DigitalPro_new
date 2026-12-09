@@ -247,7 +247,7 @@ function ProblemSection() {
 
 /* ---------- Core statement ---------- */
 
-function StatementBand({ onRequestDemo }: { onRequestDemo: () => void }) {
+function StatementBand() {
   return (
     <section className="surface-dark relative overflow-hidden bg-deep-navy py-16 md:py-24">
       <div className="pointer-events-none absolute inset-0" aria-hidden>
@@ -273,26 +273,40 @@ function StatementBand({ onRequestDemo }: { onRequestDemo: () => void }) {
             that brings their processes together, adapts to their workflows,
             and grows with their business.
           </p>
-          <div className="mx-auto mt-10 max-w-2xl rounded-2xl border border-white/15 bg-white/5 px-6 py-8 sm:px-10">
-            <p className="font-heading text-xl font-bold leading-snug sm:text-2xl">
-              {
-                "Stop paying for multiple platforms and features your business doesn't use."
-              }
-            </p>
-            <p className="mt-3 text-white/80">
-              JobFlow brings your business operations together in one flexible
-              platform, customized around the way your business works.
-            </p>
-            <div className="mt-6 flex justify-center">
-              <Button
-                variant="mint"
-                size="lg"
-                onClick={onRequestDemo}
-                icon={<ArrowRight className="h-4 w-4" />}
-              >
-                Request a Personalized Demo
-              </Button>
-            </div>
+        </motion.div>
+      </Container>
+    </section>
+  );
+}
+
+/* ---------- Stop paying + demo CTA ---------- */
+
+function StopPayingSection({ onRequestDemo }: { onRequestDemo: () => void }) {
+  return (
+    <section className="bg-white py-16 md:py-24">
+      <Container className="max-w-3xl text-center">
+        <motion.div {...reveal}>
+          <p className="text-overline mb-4" style={{ color: "var(--primary)" }}>
+            Why JobFlow
+          </p>
+          <h2 className="font-heading text-[clamp(1.75rem,4vw,2.75rem)] font-bold leading-tight text-wordmark">
+            {
+              "Stop paying for multiple platforms and features your business doesn't use."
+            }
+          </h2>
+          <p className="mx-auto mt-5 max-w-2xl text-lead text-slate">
+            JobFlow brings your business operations together in one flexible
+            platform, customized around the way your business works.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <Button
+              variant="primary"
+              size="lg"
+              onClick={onRequestDemo}
+              icon={<ArrowRight className="h-4 w-4" />}
+            >
+              Request a Personalized Demo
+            </Button>
           </div>
         </motion.div>
       </Container>
@@ -628,7 +642,8 @@ export function JobFlowLanding() {
     <>
       <Hero onRequestDemo={requestDemo} />
       <ProblemSection />
-      <StatementBand onRequestDemo={requestDemo} />
+      <StatementBand />
+      <StopPayingSection onRequestDemo={requestDemo} />
       <ModulesSection />
       <StagesSection onRequestDemo={requestDemo} />
       <VideoSection onRequestDemo={requestDemo} />
