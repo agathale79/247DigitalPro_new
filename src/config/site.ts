@@ -8,8 +8,8 @@ export const siteConfig = {
     "Empower entrepreneurs and small businesses to scale with clear strategy, proven marketing systems, and measurable growth - without carrying the burden alone.",
   url: "https://247digitalpro.com",
   email: "info@247digitalpro.com",
-  phone: "(774) 813-0053",
-  phoneTel: "+17748130053",
+  phone: "(978) 245-8974",
+  phoneTel: "+19782458974",
   experienceYears: "15+",
   ctaBackgroundImage: "/images/backgrounds/CTA section.webp",
 } as const;
