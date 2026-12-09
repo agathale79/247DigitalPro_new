@@ -10,6 +10,8 @@ interface BrandCTAProps {
   title?: string;
   description?: string;
   className?: string;
+  /** Replaces the default "Book Strategy Call" button when provided. */
+  actions?: React.ReactNode;
 }
 
 /** §08 / §09 - Dark navy CTA block with mint + outline actions */
@@ -17,6 +19,7 @@ export function BrandCTA({
   title = brandVoice.ctaDarkTitle,
   description = brandVoice.ctaConsultation,
   className = "pb-24",
+  actions,
 }: BrandCTAProps) {
   return (
     <section className={`relative ${className}`}>
@@ -48,7 +51,7 @@ export function BrandCTA({
               {description}
             </p>
             <div className="flex flex-wrap justify-center gap-4 max-w-lg mx-auto">
-              <BookStrategyCallButton variant="mint" size="lg" />
+              {actions ?? <BookStrategyCallButton variant="mint" size="lg" />}
             </div>
           </div>
         </motion.div>
