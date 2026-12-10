@@ -19,6 +19,8 @@ export interface BlogSection {
 
 export interface BlogPost extends BlogPostPreview {
   author: string;
+  /** ISO date (YYYY-MM-DD) of the last meaningful edit. Defaults to `date`. */
+  updated?: string;
   content: BlogSection[];
 }
 
@@ -402,4 +404,23 @@ export function getPostBySlug(slug: string): BlogPost | undefined {
 
 export function getAllPostSlugs(): string[] {
   return blogPosts.map((p) => p.slug);
+}
+
+/** URL-safe id for a section heading, used for table-of-contents anchors. */
+export function sectionId(heading: string, index: number): string {
+  const id = heading
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return id || `section-${index + 1}`;
+}
+
+/** Up to `limit` other posts: same category first, then the most recent. */
+export function getRelatedPosts(slug: string, limit = 3): BlogPost[] {
+  const current = getPostBySlug(slug);
+  const others = blogPosts.filter((p) => p.slug !== slug);
+  const sameCategory = others.filter((p) => p.category === current?.category);
+  const rest = others.filter((p) => p.category !== current?.category);
+  return [...sameCategory, ...rest].slice(0, limit);
 }
