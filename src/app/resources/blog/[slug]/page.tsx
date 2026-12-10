@@ -14,6 +14,7 @@ import {
   sectionId,
 } from "@/data/blog-posts";
 import { siteConfig } from "@/config/site";
+import { logoAssets } from "@/config/logo";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -296,12 +297,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
               {/* Author box */}
               <div className="mt-14 flex items-start gap-4 rounded-2xl border border-border bg-surface p-5 sm:p-6">
-                <div
-                  aria-hidden
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-deep-navy font-heading text-sm font-bold text-white"
-                >
-                  247
-                </div>
+                <Image
+                  src={logoAssets.icon}
+                  alt="247 Digital Pro"
+                  width={56}
+                  height={56}
+                  className="h-14 w-14 shrink-0 object-contain"
+                />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wide text-slate">
                     Written by
