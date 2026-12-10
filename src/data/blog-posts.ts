@@ -158,13 +158,13 @@ export const blogPosts: BlogPost[] = [
     category: "SEO",
     date: "2026-05-05",
     slug: "seo-strategies-drive-growth",
-    readTime: "7 min read",
+    readTime: "2 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/10 SEO Strategies.webp",
     author: "247 Digital Pro Team",
-    seoTitle: "SEO Strategies That Drive Organic Growth",
+    seoTitle: "10 SEO Strategies That Drive Organic Growth",
     seoDescription:
-      "Fix technical foundations, match search intent and build topical authority. SEO strategies that deliver compounding organic traffic growth.",
+      "Ten SEO strategies that work: keywords, quality content, on-page SEO, speed, backlinks, local SEO, mobile, internal links, AEO and tracking.",
     imageAlt: "Person searching on Google with a laptop, illustrating search engine optimization",
     content: [
       {
@@ -174,24 +174,63 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Fix technical foundations first",
+        heading: "1. Target the Right Keywords",
         paragraphs: [
-          "Crawlability, indexation, Core Web Vitals, and mobile usability still gate everything else. Run quarterly audits and fix broken links, redirect chains, and slow templates before publishing more content.",
-          "A fast, clean site sends positive signals to both Google and users - especially on mobile where most local and service searches happen.",
+          "Research relevant keywords your ideal customers are searching for and focus on search intent.",
         ],
       },
       {
-        heading: "Match content to search intent",
+        heading: "2. Create High-Quality Content",
         paragraphs: [
-          "Every target keyword should map to a page type: informational guide, comparison, service landing page, or local page. Misaligned intent is why great writing sometimes ranks nowhere.",
-          "Study the top results for your target query. If Google shows listicles, build a listicle. If it shows service pages, build a service page - then make yours more useful.",
+          "Publish valuable, informative, and engaging content that answers your audience's questions.",
         ],
       },
       {
-        heading: "Build topical authority",
+        heading: "3. Optimize On-Page SEO",
         paragraphs: [
-          "Cluster related articles around pillar pages and interlink them deliberately. One strong service page supported by five supporting articles beats ten orphaned posts.",
-          "Earn mentions from reputable sites in your niche - directories, partnerships, guest content, and digital PR all contribute to the authority graph search engines use to rank you.",
+          "Improve title tags, meta descriptions, headings, URLs, and image alt text.",
+        ],
+      },
+      {
+        heading: "4. Improve Website Speed",
+        paragraphs: [
+          "Optimize images, reduce unnecessary scripts, and improve loading times for a better user experience.",
+        ],
+      },
+      {
+        heading: "5. Build Quality Backlinks",
+        paragraphs: [
+          "Earn links from trusted, relevant websites to strengthen your domain authority.",
+        ],
+      },
+      {
+        heading: "6. Focus on Local SEO",
+        paragraphs: [
+          "Optimize your Google Business Profile, collect customer reviews, and maintain consistent business information.",
+        ],
+      },
+      {
+        heading: "7. Optimize for Mobile Devices",
+        paragraphs: [
+          "Ensure your website is responsive, easy to navigate, and user-friendly on smartphones.",
+        ],
+      },
+      {
+        heading: "8. Use Internal Linking",
+        paragraphs: [
+          "Connect related pages and blog posts to help visitors and search engines discover your content.",
+        ],
+      },
+      {
+        heading: "9. Optimize for AI Search (AEO)",
+        paragraphs: [
+          "Structure content with clear answers, FAQs, and authoritative information to improve visibility in AI-powered search results.",
+        ],
+      },
+      {
+        heading: "10. Track, Analyze & Improve",
+        paragraphs: [
+          "Monitor organic traffic, keyword rankings, clicks, and conversions using Google Analytics 4 and Google Search Console.",
         ],
       },
     ],
