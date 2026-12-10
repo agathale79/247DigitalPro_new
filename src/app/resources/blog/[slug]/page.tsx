@@ -135,7 +135,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
       {/* ---------- Header ---------- */}
       <header className="bg-white pb-8 pt-28 md:pb-10 md:pt-32">
-        <Container className="max-w-4xl">
+        <Container className="max-w-6xl">
+          <div className="max-w-3xl">
           <nav aria-label="Breadcrumb" className="mb-6 text-sm text-slate">
             <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <li>
@@ -186,22 +187,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </>
             )}
           </div>
-        </Container>
 
-        {post.image && (
-          <Container className="mt-10 max-w-4xl">
-            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-border bg-linear-to-br from-mid-mint to-deep-mint">
+          {post.image && (
+            <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-2xl border border-border bg-linear-to-br from-mid-mint to-deep-mint">
               <Image
                 src={post.image}
                 alt={post.title}
                 fill
                 priority
                 className="object-cover object-center"
-                sizes="(max-width: 896px) 100vw, 896px"
+                sizes="(max-width: 768px) 100vw, 768px"
               />
             </div>
-          </Container>
-        )}
+          )}
+          </div>
+        </Container>
       </header>
 
       {/* ---------- Body ---------- */}
