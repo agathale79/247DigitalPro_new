@@ -21,6 +21,12 @@ export interface BlogPost extends BlogPostPreview {
   author: string;
   /** ISO date (YYYY-MM-DD) of the last meaningful edit. Defaults to `date`. */
   updated?: string;
+  /** Search-result title (aim for 43 characters or fewer; the site name is added). Defaults to `title`. */
+  seoTitle?: string;
+  /** Meta description for search results and link previews (about 120-155 characters). Defaults to `excerpt`. */
+  seoDescription?: string;
+  /** Text description of the cover image for screen readers and image search. Defaults to `title`. */
+  imageAlt?: string;
   content: BlogSection[];
 }
 
@@ -37,6 +43,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/Automation-systems.gif",
     author: "247 Digital Pro Team",
+    seoTitle: "Job Costing Software for Contractors",
+    seoDescription:
+      "See how a custom Production Board gives contractors real-time job costing, scheduling and per-job profit tracking, replacing spreadsheet chaos.",
+    imageAlt: "Gears and business icons on a digital screen representing job management and costing software",
     content: [
       {
         paragraphs: [
@@ -107,6 +117,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/How AI Is Revolutionizing.webp",
     author: "247 Digital Pro Team",
+    seoTitle: "How AI Is Changing Digital Marketing",
+    seoDescription:
+      "See how AI is changing audience targeting, content creation and campaign optimization in 2026, and what marketing teams should do this quarter.",
+    imageAlt: "Robot with a glowing brain graphic representing artificial intelligence in digital marketing",
     content: [
       {
         paragraphs: [
@@ -144,10 +158,14 @@ export const blogPosts: BlogPost[] = [
     category: "SEO",
     date: "2026-05-05",
     slug: "seo-strategies-drive-growth",
-    readTime: "7 min read",
+    readTime: "2 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/10 SEO Strategies.webp",
     author: "247 Digital Pro Team",
+    seoTitle: "10 SEO Strategies That Drive Organic Growth",
+    seoDescription:
+      "Ten SEO strategies that work: keywords, quality content, on-page SEO, speed, backlinks, local SEO, mobile, internal links, AEO and tracking.",
+    imageAlt: "Person searching on Google with a laptop, illustrating search engine optimization",
     content: [
       {
         paragraphs: [
@@ -156,24 +174,63 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Fix technical foundations first",
+        heading: "1. Target the Right Keywords",
         paragraphs: [
-          "Crawlability, indexation, Core Web Vitals, and mobile usability still gate everything else. Run quarterly audits and fix broken links, redirect chains, and slow templates before publishing more content.",
-          "A fast, clean site sends positive signals to both Google and users - especially on mobile where most local and service searches happen.",
+          "Research relevant keywords your ideal customers are searching for and focus on search intent.",
         ],
       },
       {
-        heading: "Match content to search intent",
+        heading: "2. Create High-Quality Content",
         paragraphs: [
-          "Every target keyword should map to a page type: informational guide, comparison, service landing page, or local page. Misaligned intent is why great writing sometimes ranks nowhere.",
-          "Study the top results for your target query. If Google shows listicles, build a listicle. If it shows service pages, build a service page - then make yours more useful.",
+          "Publish valuable, informative, and engaging content that answers your audience's questions.",
         ],
       },
       {
-        heading: "Build topical authority",
+        heading: "3. Optimize On-Page SEO",
         paragraphs: [
-          "Cluster related articles around pillar pages and interlink them deliberately. One strong service page supported by five supporting articles beats ten orphaned posts.",
-          "Earn mentions from reputable sites in your niche - directories, partnerships, guest content, and digital PR all contribute to the authority graph search engines use to rank you.",
+          "Improve title tags, meta descriptions, headings, URLs, and image alt text.",
+        ],
+      },
+      {
+        heading: "4. Improve Website Speed",
+        paragraphs: [
+          "Optimize images, reduce unnecessary scripts, and improve loading times for a better user experience.",
+        ],
+      },
+      {
+        heading: "5. Build Quality Backlinks",
+        paragraphs: [
+          "Earn links from trusted, relevant websites to strengthen your domain authority.",
+        ],
+      },
+      {
+        heading: "6. Focus on Local SEO",
+        paragraphs: [
+          "Optimize your Google Business Profile, collect customer reviews, and maintain consistent business information.",
+        ],
+      },
+      {
+        heading: "7. Optimize for Mobile Devices",
+        paragraphs: [
+          "Ensure your website is responsive, easy to navigate, and user-friendly on smartphones.",
+        ],
+      },
+      {
+        heading: "8. Use Internal Linking",
+        paragraphs: [
+          "Connect related pages and blog posts to help visitors and search engines discover your content.",
+        ],
+      },
+      {
+        heading: "9. Optimize for AI Search (AEO)",
+        paragraphs: [
+          "Structure content with clear answers, FAQs, and authoritative information to improve visibility in AI-powered search results.",
+        ],
+      },
+      {
+        heading: "10. Track, Analyze & Improve",
+        paragraphs: [
+          "Monitor organic traffic, keyword rankings, clicks, and conversions using Google Analytics 4 and Google Search Console.",
         ],
       },
     ],
@@ -230,6 +287,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Why Your Business (1).webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Why You Need Measurable Marketing Systems",
+    seoDescription:
+      "Disconnected tactics cost deals. Learn how to define your key metrics and connect your tools so every marketing effort ties to leads and revenue.",
+    imageAlt: "Marketing team reviewing funnel, attribution and customer journey reports around a table",
     content: [
       {
         paragraphs: [
@@ -263,6 +324,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Social Media ROI.webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Social Media ROI: Metrics That Matter",
+    seoDescription:
+      "Likes don't pay the bills. Learn which social media metrics prove ROI: engagement quality, conversion paths and proper attribution.",
+    imageAlt: "Hand holding a phone that shows a social media engagement dashboard with likes, comments and shares",
     content: [
       {
         paragraphs: [
@@ -295,6 +360,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Content Marketing Playbook (1).webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Content Marketing for Service Businesses",
+    seoDescription:
+      "A practical content marketing playbook for service businesses: map content to the buyer journey and turn proof into case studies and assets.",
+    imageAlt: "Woman planning a content strategy and calendar with sticky notes while drafting a blog post",
     content: [
       {
         paragraphs: [
@@ -327,6 +396,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Web Performance Core (1).webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Core Web Vitals Explained: LCP, INP, CLS",
+    seoDescription:
+      "LCP, INP and CLS explained in plain English, with practical fixes to speed up your site and improve rankings, conversions and user experience.",
+    imageAlt: "Dark monitor showing website performance metrics and code",
     content: [
       {
         paragraphs: [
