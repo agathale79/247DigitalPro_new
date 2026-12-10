@@ -115,10 +115,11 @@ export const blogPosts: BlogPost[] = [
     category: "AI Trends",
     date: "2026-05-10",
     slug: "ai-revolutionizing-digital-marketing",
-    readTime: "5 min read",
+    readTime: "6 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/How AI Is Revolutionizing.webp",
     author: "247 Digital Pro Team",
+    updated: "2026-12-09",
     seoTitle: "How AI Is Changing Digital Marketing",
     seoDescription:
       "See how AI is changing audience targeting, content creation and campaign optimization in 2026, and what marketing teams should do this quarter.",
@@ -126,29 +127,94 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Artificial intelligence is no longer a novelty in marketing - it's the infrastructure behind how modern teams plan, launch, and optimize campaigns. From predictive audience modeling to generative creative, AI compresses weeks of manual work into hours while surfacing patterns humans would miss.",
+          "Artificial intelligence is no longer a novelty in marketing. It is the infrastructure behind how modern teams plan, launch, and optimize campaigns. From predictive audience modeling to generative creative, AI compresses weeks of manual work into hours while surfacing patterns humans would miss.",
           "For small and mid-size businesses, the opportunity isn't to replace strategy with automation. It's to use AI as a force multiplier so lean teams can compete with enterprises on speed, personalization, and measurement.",
+          "This guide covers where AI is genuinely useful in 2026, where it still needs a human in charge, and a practical plan for putting it to work this quarter without wasting budget.",
         ],
       },
       {
         heading: "Smarter audience targeting",
         paragraphs: [
-          "Machine learning models now analyze thousands of signals - browsing behavior, purchase history, content engagement - to predict who's most likely to convert. Platforms like Google and Meta bake this into their bidding systems, but the real edge comes from feeding them clean first-party data.",
+          "Machine learning models now analyze thousands of signals, including browsing behavior, purchase history, and content engagement, to predict who's most likely to convert. Platforms like Google and Meta bake this into their bidding systems, but the real edge comes from feeding them clean first-party data.",
           "Start by consolidating CRM, website, and ad platform data. Tag high-value actions clearly, then let algorithms optimize toward qualified leads rather than cheap clicks.",
+          "A few things make targeting work better with AI-driven ad platforms:",
+        ],
+        list: [
+          "Clean conversion data: send real outcomes such as booked calls, quotes and sales, not just page views or form starts.",
+          "Customer lists: upload your best customers so platforms can find similar people, within the privacy rules that apply to you.",
+          "Broad targeting with strong signals: let the algorithm explore, but give it accurate goals and creative that filters out the wrong audience.",
+          "Patience: automated bidding needs a learning period, so avoid changing budgets and goals every few days.",
         ],
       },
       {
         heading: "Content at scale without losing voice",
         paragraphs: [
-          "Generative AI accelerates drafts, outlines, and variant testing. The risk is sounding generic. The fix: train workflows on your brand voice, customer language, and proof points - then use AI for speed while humans edit for accuracy and tone.",
+          "Generative AI accelerates drafts, outlines, and variant testing. The risk is sounding generic. The fix: train workflows on your brand voice, customer language, and proof points, then use AI for speed while humans edit for accuracy and tone.",
           "Teams that win treat AI as a co-writer, not a replacement. Every published piece should still pass a human quality bar.",
+          "Good uses for AI in content include turning a long article into email, social and video scripts, generating ten headline options to test, summarizing interview notes, and drafting first versions of product descriptions. Weak uses include publishing unedited text, inventing statistics or quotes, and writing about topics where nobody on your team has real experience. Search engines reward helpful content with real expertise behind it, however it was produced.",
+        ],
+      },
+      {
+        heading: "Personalization across the customer journey",
+        paragraphs: [
+          "Personalization used to mean putting a first name in an email. Today, AI can adjust what each person sees based on what they have done: the pages they viewed, the products they compared, and the stage they are at in the buying process.",
+          "For a service business, that might mean a follow-up email that mentions the exact service a visitor read about, a remarketing ad that answers the most common objection for that service, or a website form that asks only the questions that matter. The goal is relevance, not creepiness. Use data people have knowingly shared, and be transparent about it.",
+        ],
+      },
+      {
+        heading: "Faster reporting and better decisions",
+        paragraphs: [
+          "One of the most practical uses of AI is analysis. Tools can now scan campaign data, flag unusual changes, and explain in plain language what moved and why. That saves hours every month and helps small teams spot problems sooner.",
+          "Use it to find the pages and ads that quietly drive leads, spot wasted spend such as search terms that never convert, and forecast how a budget change might play out. Always check the numbers against your source data before acting. AI summaries can sound confident and still be wrong.",
+        ],
+      },
+      {
+        heading: "Guardrails: privacy, accuracy and brand",
+        paragraphs: [
+          "AI tools make mistakes, and they handle your data in ways you need to understand. Set simple rules before your team starts using them:",
+        ],
+        list: [
+          "Privacy: never paste confidential client data, passwords or personal customer details into tools you have not approved.",
+          "Accuracy: have a person verify every fact, figure, quote and claim before anything is published.",
+          "Disclosure: follow platform and legal rules about disclosing AI-generated or AI-altered content where they apply.",
+          "Brand: keep a short style guide with your tone, words to avoid and proof points, and give it to every tool and every person.",
+          "Ownership: decide who approves AI-assisted work and who is accountable for it.",
         ],
       },
       {
         heading: "What to do this quarter",
         paragraphs: [
-          "Audit one channel where you're spending the most - paid search, Meta, or email - and identify one workflow AI can accelerate without sacrificing quality.",
-          "Document baseline metrics before you change anything. AI-driven improvements only matter if you can prove lift in leads, CPA, or revenue - not just impressions.",
+          "Audit one channel where you're spending the most (paid search, Meta, or email) and identify one workflow AI can accelerate without sacrificing quality.",
+          "Document baseline metrics before you change anything. AI-driven improvements only matter if you can prove lift in leads, CPA, or revenue, not just impressions.",
+          "A simple plan for the next 90 days:",
+        ],
+        list: [
+          "Weeks 1 to 2: pick one channel, record your current leads, cost per lead and conversion rate, and clean up your conversion tracking.",
+          "Weeks 3 to 6: run one controlled test, such as AI-assisted ad variations or an AI-drafted email series, against your current version.",
+          "Weeks 7 to 10: compare results to your baseline, keep what worked and drop what did not.",
+          "Weeks 11 to 12: write down the process, then repeat on a second channel.",
+        ],
+      },
+      {
+        heading: "Choosing the right AI tools",
+        paragraphs: [
+          "The market is crowded, and new tools launch every week. Instead of collecting subscriptions, start from the job to be done and choose the simplest tool that does it well.",
+          "Most small teams get the most value from tools already built into platforms they use: the AI features inside Google Ads, Meta, your email platform and your CRM. Add a general-purpose writing assistant for drafts and research, and one analytics assistant for reporting. Before paying for anything new, run a two-week trial on a real task and compare the time saved and the quality of the output against your current process. If you cannot measure a benefit, cancel it.",
+        ],
+      },
+      {
+        heading: "Common questions",
+        paragraphs: [
+          "Will AI replace marketers? It replaces tasks, not judgment. Drafting, formatting, reporting and testing are getting faster, while strategy, positioning, creativity and client relationships still need people.",
+          "Is AI-written content bad for SEO? Search engines focus on whether content is helpful, accurate and created with real expertise, not on how it was drafted. Unedited, generic text performs poorly. Edited, original, well-researched content can perform well.",
+          "How much does it cost to get started? Many useful features are included in tools you already pay for. A small team can begin with a general assistant subscription and the AI features in its ad and email platforms.",
+          "How do I know whether it is working? Compare leads, cost per lead and revenue against the baseline you recorded before the change, over the same period and channel.",
+        ],
+      },
+      {
+        heading: "Final thoughts",
+        paragraphs: [
+          "AI will keep changing quickly, but the businesses that benefit most are not the ones chasing every new tool. They are the ones with clear goals, clean data and a habit of measuring results. If you would like help finding where AI can add real value to your marketing, book a free strategy call with our team.",
         ],
       },
     ],
@@ -354,10 +420,11 @@ export const blogPosts: BlogPost[] = [
     category: "Strategy",
     date: "2026-04-20",
     slug: "measurable-marketing-systems",
-    readTime: "6 min read",
+    readTime: "5 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Why Your Business (1).webp",
     author: "247 Digital Pro Team",
+    updated: "2026-12-09",
     seoTitle: "Why You Need Measurable Marketing Systems",
     seoDescription:
       "Disconnected tactics cost deals. Learn how to define your key metrics and connect your tools so every marketing effort ties to leads and revenue.",
@@ -365,21 +432,86 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Posting on social, running ads, and publishing blog content without a connected system is activity - not growth. Measurable marketing ties every tactic to pipeline, revenue, and repeatable playbooks.",
+          "Posting on social, running ads, and publishing blog content without a connected system is activity, not growth. Measurable marketing ties every tactic to pipeline, revenue, and repeatable playbooks.",
           "When channels operate in silos, you can't tell which efforts drive qualified leads or which campaigns waste budget. Systems fix that.",
+          "This article explains what a measurable marketing system looks like, how to set one up with tools you probably already have, and the monthly habits that turn the data into better decisions.",
+        ],
+      },
+      {
+        heading: "The real cost of disconnected tactics",
+        paragraphs: [
+          "Most small businesses do real marketing work. The problem is that the pieces do not talk to each other. The website form goes to one inbox, ads report in their own dashboard, social media lives in a third place, and nobody can say which of them produced last month's best customer.",
+          "The result is predictable. Budget stays with the channels that are easiest to see rather than the ones that work. Leads get slow follow-up because nobody owns the handoff. Good campaigns get cut and weak ones continue, because opinions fill the gap where data should be.",
         ],
       },
       {
         heading: "Define your north-star metrics",
         paragraphs: [
           "Pick a small set: qualified leads, cost per acquisition, conversion rate by stage, and revenue influenced. Vanity metrics like impressions and followers only matter if they correlate with these outcomes.",
+          "Write each metric down with a clear definition, because teams often disagree without realizing it. A good starting set looks like this:",
+        ],
+        list: [
+          "Qualified leads: enquiries that fit your ideal customer and budget, not every form fill.",
+          "Cost per acquisition (CPA): total marketing spend divided by new customers won in the same period.",
+          "Conversion rate by stage: the share of people who move from visitor to lead, lead to opportunity, and opportunity to customer.",
+          "Revenue influenced: the value of deals where marketing played a part, even if it was not the last click.",
         ],
       },
       {
         heading: "Connect tools end to end",
         paragraphs: [
           "Website forms, ad platforms, CRM, and analytics should share UTM discipline and conversion events. A lead should be traceable from first click to closed deal.",
-          "Monthly reviews should answer: what worked, what didn't, and what we're changing next - backed by data, not opinions.",
+          "The basic setup is not complicated:",
+        ],
+        list: [
+          "UTM parameters: tag every ad, email and social link with source, medium and campaign names, and keep a shared naming guide so they stay consistent.",
+          "Conversion events: set up form submissions, phone calls and booked meetings as key events in Google Analytics 4 and your ad platforms.",
+          "CRM capture: store the original source of every lead in your CRM, so it is still there when the deal closes months later.",
+          "Call tracking: if phone calls matter to your business, use call tracking so they are not invisible.",
+          "Offline results: feed closed deals and revenue back into the CRM, and where possible into your ad platforms, so they optimize for real customers.",
+        ],
+      },
+      {
+        heading: "Build a monthly review rhythm",
+        paragraphs: [
+          "Monthly reviews should answer: what worked, what didn't, and what we're changing next, backed by data, not opinions.",
+          "Keep the meeting short and the report to one page. Show spend, leads, cost per lead, conversion rate and revenue by channel, with a note on the three biggest movements and the likely reason for each. End with a list of decisions: what to stop, what to start and what to test. Assign an owner and a date to each.",
+        ],
+      },
+      {
+        heading: "Common mistakes to avoid",
+        paragraphs: [
+          "Even good teams trip over the same problems:",
+        ],
+        list: [
+          "Tracking too much: dozens of metrics hide the three that matter.",
+          "Trusting one platform: each ad platform credits itself, so compare it with your analytics and CRM.",
+          "Ignoring lead quality: a cheap lead that never buys is expensive.",
+          "No ownership: if nobody is responsible for the numbers, nobody improves them.",
+          "Changing too much at once: change one thing at a time so you know what caused the result.",
+        ],
+      },
+      {
+        heading: "A simple example of a connected system",
+        paragraphs: [
+          "Imagine a home services company that runs search ads, posts on social media and sends a monthly email. Without a system, each reports its own success and the owner guesses.",
+          "With a connected setup, every ad and email link carries UTM tags, every form submission and phone call is recorded as a conversion, and each lead lands in the CRM with its original source. When a job closes, the revenue is attached to that source. At the end of the month the owner can see that search ads brought the most leads, that a smaller email campaign produced the highest-value jobs, and that one social campaign generated plenty of enquiries but almost no customers. Budget moves toward what pays back, and the weakest campaign gets fixed or stopped.",
+        ],
+      },
+      {
+        heading: "Where to start",
+        paragraphs: [
+          "You do not need new software to begin. This month, write down your four core metrics, tag your links consistently, confirm that every form and call is tracked, and schedule a 30-minute review for the end of the month. Once that rhythm is working, add more detail.",
+          "If you would like help connecting your website, ads, CRM and reporting, book a free strategy call with our team and we will map out what to fix first.",
+        ],
+      },
+      {
+        heading: "Common questions",
+        paragraphs: [
+          "Do I need an expensive tool? No. Google Analytics 4, Google Search Console, a basic CRM and a shared spreadsheet are enough to start. Add tools when you hit a clear limit.",
+          "How long until the data is useful? Expect a few weeks to collect enough activity to see patterns, and a few months to link marketing to closed deals if your sales cycle is long.",
+          "What is the difference between attribution and tracking? Tracking records what happened, such as a click or a form submission. Attribution decides how much credit each touchpoint deserves.",
+          "Who should own the numbers? One named person, even in a small team. Shared ownership usually means nobody checks.",
         ],
       },
     ],
@@ -395,6 +527,7 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Social Media ROI.webp",
     author: "247 Digital Pro Team",
+    updated: "2026-12-09",
     seoTitle: "Social Media ROI: Metrics That Matter",
     seoDescription:
       "Likes don't pay the bills. Learn which social media metrics prove ROI: engagement quality, conversion paths and proper attribution.",
@@ -402,20 +535,86 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Social platforms optimize for time on site - not your revenue. To prove ROI, you need metrics tied to business outcomes: clicks to site, form fills, booked calls, and assisted conversions.",
+          "Social platforms optimize for time on site, not your revenue. To prove ROI, you need metrics tied to business outcomes: clicks to site, form fills, booked calls, and assisted conversions.",
+          "That does not mean engagement is unimportant. It means engagement is a clue, not the goal. This article shows which social media metrics are worth tracking, how to connect them to leads and revenue, and how to report results in a way that decision makers trust.",
+        ],
+      },
+      {
+        heading: "Start with a business goal",
+        paragraphs: [
+          "Every useful social media report begins with a goal that matters to the business, such as more qualified leads, more booked consultations or more repeat customers. Pick one primary goal per channel, then choose the metrics that show progress toward it.",
+          "A brand awareness goal points to reach and profile visits. A lead generation goal points to link clicks, form fills and cost per lead. A retention goal points to comments, replies and repeat purchases. Mixing the goals together is how reports end up full of numbers and short of answers.",
         ],
       },
       {
         heading: "Engagement quality over volume",
         paragraphs: [
           "Save rate, shares, profile visits, and link clicks matter more than raw likes. Content that drives action signals platform algorithms to show you to more of the right people.",
+          "A quick way to judge a post is to ask how much effort the audience put in. A like takes a second. A save means someone wants to come back to it. A share puts your name in front of their network. A comment with a real question is a buying signal. A link click is the start of a visit to your site. Rank your metrics by effort and focus on the top of that list.",
+        ],
+      },
+      {
+        heading: "Track the full journey from reach to revenue",
+        paragraphs: [
+          "Think of social media results as a funnel and measure each step:",
+        ],
+        list: [
+          "Reach and impressions: how many people saw your content. Useful for awareness, but only the starting point.",
+          "Engagement: saves, shares, comments and profile visits that show real interest.",
+          "Clicks: link clicks and sessions from social to your website, measured in your analytics.",
+          "Leads: form fills, calls and booked meetings that started on social.",
+          "Revenue: customers and sales you can trace back to social, directly or as an assist.",
         ],
       },
       {
         heading: "Attribute conversions properly",
         paragraphs: [
           "Use UTM parameters on every bio link and ad. Compare last-click vs. assisted conversions in GA4 so social gets credit when it influences a journey that closes elsewhere.",
-          "Report monthly: spend, reach, site sessions, leads, and CPA - in one slide stakeholders can understand.",
+          "This matters because many people discover a business on social, then search for the name later and convert from Google. If you only look at last-click results, social looks weaker than it is. Add a short question to your forms, such as how did you hear about us, to catch the influence that tracking misses.",
+        ],
+      },
+      {
+        heading: "How to calculate social media ROI",
+        paragraphs: [
+          "The basic formula is simple: ROI equals revenue from social minus the cost of social, divided by the cost of social, then multiplied by 100 to get a percentage.",
+          "As an illustration, if you spend $2,000 in a month on ad spend, tools and staff time, and the leads from social turn into $6,000 of new business, your ROI is ($6,000 minus $2,000) divided by $2,000, which is 200 percent. Cost per acquisition is $2,000 divided by the number of customers won.",
+          "Be honest about costs. Include creative production, software and the time your team spends, not just ad spend. Sales cycles can be long, so look at results over a few months rather than a single week.",
+        ],
+      },
+      {
+        heading: "Report monthly in one slide",
+        paragraphs: [
+          "Report monthly: spend, reach, site sessions, leads, and CPA, in one slide stakeholders can understand.",
+          "Add two short notes under the numbers: what worked best this month and what you will change next month. Keep the same layout every time so trends are easy to see, and compare each month to the previous one and to the same month last year when you have that data.",
+        ],
+      },
+      {
+        heading: "Match metrics to each platform",
+        paragraphs: [
+          "Each platform behaves differently, so the metrics that matter change too. Do not hold every channel to the same yardstick.",
+          "LinkedIn is usually strongest for lead generation in business services, so watch profile visits, link clicks, connection requests and messages from ideal customers. Instagram and TikTok are strong for discovery and brand, so track reach, saves, shares and follower growth among the right audience. Facebook is useful for local communities, events and reviews, so watch messages, local reach and recommendations. YouTube builds trust through longer content, so look at watch time, returning viewers and clicks from the description. Whatever the platform, connect at least one metric to a website visit or enquiry.",
+        ],
+      },
+      {
+        heading: "Mistakes to avoid",
+        paragraphs: [
+          "A few habits make social media results harder to trust:",
+        ],
+        list: [
+          "Chasing follower counts: a smaller audience that buys beats a large one that does not.",
+          "Untagged links: without UTM parameters, social traffic is hidden inside direct or referral traffic.",
+          "Reporting every number: choose a handful of metrics tied to your goal.",
+          "Judging after one post: look at patterns across a month or more.",
+          "Ignoring lead quality: check whether social leads become customers, not only how many arrive.",
+        ],
+      },
+      {
+        heading: "Common questions",
+        paragraphs: [
+          "What is a good engagement rate? It depends on the platform, industry and audience size, so compare against your own past results rather than a generic number.",
+          "Should I pay for social ads? Paid social can work well when you have a clear offer and tracking in place. Start small, test a few audiences and creative ideas, and scale what delivers leads at an acceptable cost.",
+          "How often should I post? Post as often as you can maintain with quality. A steady rhythm of useful content beats bursts followed by silence.",
+          "How long does it take to see ROI? Paid campaigns can show results within weeks. Organic social usually takes a few months to build momentum, so judge it over a longer period.",
         ],
       },
     ],
@@ -427,10 +626,11 @@ export const blogPosts: BlogPost[] = [
     category: "Content",
     date: "2026-04-08",
     slug: "content-marketing-service-business",
-    readTime: "8 min read",
+    readTime: "5 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Content Marketing Playbook (1).webp",
     author: "247 Digital Pro Team",
+    updated: "2026-12-09",
     seoTitle: "Content Marketing for Service Businesses",
     seoDescription:
       "A practical content marketing playbook for service businesses: map content to the buyer journey and turn proof into case studies and assets.",
@@ -438,20 +638,88 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Service businesses win content marketing when they answer buyer questions at every stage - and prove outcomes with real examples. Generic industry news rarely converts; specific, helpful content does.",
+          "Service businesses win content marketing when they answer buyer questions at every stage, and prove outcomes with real examples. Generic industry news rarely converts; specific, helpful content does.",
+          "Unlike a product company, a service business sells trust before anything else. People hire the provider they believe understands their problem and has solved it before. Content is how you build that belief at scale, before the first phone call.",
+          "This playbook walks through a practical framework you can follow with a small team: start with customer questions, map content to the buyer journey, turn your best work into proof, and measure what matters.",
+        ],
+      },
+      {
+        heading: "Start with your customers' questions",
+        paragraphs: [
+          "The best content ideas are already in your inbox and on your sales calls. Write down the questions prospects ask before they hire you, the objections that slow decisions, and the mistakes you see people make before they come to you.",
+          "Then check search tools to see how people phrase those questions online. Google's autocomplete, the People also ask box and Search Console all show real language. A single honest answer to a question your customers actually ask will outperform ten generic articles about your industry.",
         ],
       },
       {
         heading: "Map content to the buyer journey",
         paragraphs: [
           "Awareness: problem-focused articles and short videos. Consideration: comparisons, process explainers, and FAQs. Decision: case studies, testimonials, and clear service pages with CTAs.",
-          "Each piece should have one job and one next step - read another article, book a call, or request a quote.",
+          "Each piece should have one job and one next step: read another article, book a call, or request a quote.",
+          "Most service businesses publish too much awareness content and too little decision content. If you only have time for a few pieces, start at the bottom of the journey with service pages, case studies and FAQs, because those are read by people ready to buy.",
+        ],
+      },
+      {
+        heading: "Content formats that work for service businesses",
+        paragraphs: [
+          "You do not need to be everywhere. Choose a few formats you can keep up with:",
+        ],
+        list: [
+          "Service pages: one clear page per service, explaining who it is for, how it works, what it costs or how pricing works, and what happens next.",
+          "Case studies: the strongest proof you have, covered in the next section.",
+          "How-to guides and checklists: practical help that shows your expertise and earns search traffic.",
+          "FAQ pages: direct answers to the questions buyers ask before they call.",
+          "Short videos: a founder explaining a common mistake, a team walkthrough or a project tour.",
+          "Email: a monthly note with one useful idea keeps past leads warm.",
         ],
       },
       {
         heading: "Repurpose proof into assets",
         paragraphs: [
           "Turn client wins into case studies, pull quotes into social snippets, and extract data points for landing pages. One delivered project can fuel a month of content if you plan reuse upfront.",
+          "For example, a single case study can become a page on your site, a short LinkedIn post about the result, a quote graphic from the client, an email to your list, a section on a relevant service page, and an answer in your FAQ. Ask clients for permission and a quote at the end of every project, while the result is fresh.",
+        ],
+      },
+      {
+        heading: "Write case studies that sell",
+        paragraphs: [
+          "A case study is a story with a measurable ending. A simple structure keeps it focused:",
+        ],
+        list: [
+          "The situation: who the client is and what was not working.",
+          "The challenge: what made it hard, in the client's own words where possible.",
+          "The approach: what you did and why, in plain language.",
+          "The result: specific numbers, such as more leads, faster turnaround or lower costs.",
+          "The next step: a short invitation for readers with a similar problem to get in touch.",
+        ],
+      },
+      {
+        heading: "Plan a simple publishing rhythm",
+        paragraphs: [
+          "Consistency beats volume. A realistic schedule for a small team is one strong article or case study per month, one short video or social series per week, and one email per month, all drawn from the same topic.",
+          "Keep a running list of ideas, assign each to a stage of the buyer journey, and plan a quarter at a time. Refresh your best performing pages twice a year with new examples, updated numbers and better internal links.",
+        ],
+      },
+      {
+        heading: "Make your content easy to find",
+        paragraphs: [
+          "Great content only helps if the right people can find it. Build a few simple habits into every piece you publish.",
+          "Choose one main topic per page and use the words customers use in the title, headings and first paragraph. Link each new article to the related service page, and link your service pages back to helpful guides. Add a clear call to action at the end, and make sure the page loads quickly on a phone. For local services, mention the areas you serve and keep your Google Business Profile up to date with links to your best pages. Over time, these small steps compound into steady, qualified traffic.",
+        ],
+      },
+      {
+        heading: "Measure what matters",
+        paragraphs: [
+          "Judge content by business results, not just traffic. Track organic visits to your service pages, enquiries that came from content, which articles people read before they contacted you, and how many of those leads became customers. Ask new clients what they read or watched before reaching out.",
+          "If a piece gets traffic but no enquiries, improve its next step. If it gets enquiries but little traffic, find ways to promote it. Either way, the data tells you what to make more of.",
+        ],
+      },
+      {
+        heading: "Common questions",
+        paragraphs: [
+          "How long before content marketing works? Expect to see early signs in two to three months and meaningful lead growth in six to twelve, depending on competition and consistency.",
+          "How much content do I need? Start with your core service pages, three to five case studies and a handful of articles answering your most common questions. Add to it steadily.",
+          "Should I write everything myself? You know your business best, so the ideas and examples should come from you or your team. A writer or editor can help shape them into clear, polished pieces.",
+          "What if I do not have case studies yet? Start with short project summaries, client quotes, before and after photos or a simple explanation of your process. Collect more detail as projects finish.",
         ],
       },
     ],
@@ -463,10 +731,11 @@ export const blogPosts: BlogPost[] = [
     category: "Technology",
     date: "2026-03-28",
     slug: "core-web-vitals-explained",
-    readTime: "7 min read",
+    readTime: "5 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Web Performance Core (1).webp",
     author: "247 Digital Pro Team",
+    updated: "2026-12-09",
     seoTitle: "Core Web Vitals Explained: LCP, INP, CLS",
     seoDescription:
       "LCP, INP and CLS explained in plain English, with practical fixes to speed up your site and improve rankings, conversions and user experience.",
@@ -474,25 +743,94 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "Core Web Vitals are Google's user-experience metrics: Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS). They affect rankings and - more importantly - whether visitors stay and convert.",
+          "Core Web Vitals are Google's user-experience metrics: Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS). They affect rankings and, more importantly, whether visitors stay and convert.",
+          "The names sound technical, but each one answers a simple question a visitor has: how fast does the page appear, how quickly does it respond when I tap, and does it stay still while I read? This guide explains all three in plain English and shows the fixes that usually make the biggest difference.",
+        ],
+      },
+      {
+        heading: "What Google measures and what counts as good",
+        paragraphs: [
+          "Google considers a page good when at least 75 percent of real visits meet the target for each metric. The targets are:",
+        ],
+        list: [
+          "LCP: 2.5 seconds or less. This is how long the main content, usually a hero image or large heading, takes to appear.",
+          "INP: 200 milliseconds or less. This is how quickly the page reacts after someone taps, clicks or types.",
+          "CLS: 0.1 or less. This is a score for how much the layout shifts unexpectedly while the page loads.",
         ],
       },
       {
         heading: "LCP: load the main content fast",
         paragraphs: [
           "Optimize hero images (WebP/AVIF, proper sizing), preload critical fonts, and reduce server response time. LCP should hit under 2.5 seconds on mobile for a good score.",
+          "Work through the common causes in this order:",
+        ],
+        list: [
+          "Slow server: use good hosting or a content delivery network (CDN) and cache pages where you can.",
+          "Heavy hero image: resize it to the size it is actually shown, compress it and use a modern format.",
+          "Lazy loading mistakes: never lazy-load the main image at the top of the page, since that delays it.",
+          "Render-blocking files: defer scripts and styles that are not needed for the first screen.",
+          "Slow fonts: preload the fonts you use above the fold and avoid loading many weights.",
         ],
       },
       {
         heading: "INP: keep interactions responsive",
         paragraphs: [
           "Break up long JavaScript tasks, defer non-critical scripts, and audit third-party widgets that block the main thread. Users notice lag on forms and menus before Google flags it.",
+          "INP replaced the older First Input Delay metric in 2024 and is stricter, because it looks at every interaction during a visit rather than only the first. The usual culprits are chat widgets, tracking tags, sliders and heavy page builders. Remove what you do not use, load the rest after the page is usable, and test on a mid-range phone, not only on a fast laptop.",
         ],
       },
       {
         heading: "CLS: stop layout jumping",
         paragraphs: [
           "Set width and height on images and embeds, reserve space for ads and banners, and avoid injecting content above existing UI after load. Stable layouts feel professional and reduce bounce.",
+          "Also watch for late-loading fonts that change the size of text, cookie banners that push content down, and sticky bars that appear after a delay. A simple test is to load the page on a slow connection and watch whether anything moves while you are trying to read or tap.",
+        ],
+      },
+      {
+        heading: "How to test your site",
+        paragraphs: [
+          "Use more than one tool, because they show different views:",
+        ],
+        list: [
+          "PageSpeed Insights: shows real-user data from Chrome where available, plus a lab test with specific suggestions.",
+          "Search Console: the Core Web Vitals report groups your URLs into good, needs improvement and poor.",
+          "Chrome DevTools: lets you record a page load and see what slows it down.",
+          "Real devices: check the site on an ordinary phone over a normal mobile connection.",
+        ],
+      },
+      {
+        heading: "Why speed affects your business",
+        paragraphs: [
+          "A fast, stable site is good for search, but the bigger reason to care is people. Visitors on phones leave quickly when a page is slow or jumpy, and every lost visitor is a lost enquiry or sale.",
+          "Core Web Vitals are one signal among many in Google's ranking systems, so improving them will not rescue thin content or a weak offer. They do tend to matter most when your page is competing with similar pages on relevance and quality, and they almost always improve conversions, because pages that feel fast and steady feel trustworthy. Treat performance as part of the customer experience, not only an SEO task.",
+        ],
+      },
+      {
+        heading: "Fixes by platform",
+        paragraphs: [
+          "The right approach depends on how your site is built:",
+        ],
+        list: [
+          "WordPress: use a lightweight theme, limit plugins, compress images automatically and add caching.",
+          "Shopify and other builders: compress product images, remove unused apps and keep themes up to date.",
+          "Custom or React sites: split code so each page loads only what it needs, optimize images and reduce third-party scripts.",
+          "Any platform: use a CDN, serve modern image formats and set explicit sizes for images and embeds.",
+        ],
+      },
+      {
+        heading: "Where to start",
+        paragraphs: [
+          "Begin with your most visited pages, usually the homepage and your top service pages. Run PageSpeed Insights, fix the largest image first, remove unused scripts and plugins, then add dimensions to images and embeds. Retest after each change and check Search Console again in a few weeks, since real-user data takes time to update.",
+          "If your site is slow and you are not sure why, book a free strategy call with our team and we will help you find the biggest wins.",
+        ],
+      },
+      {
+        heading: "Common questions",
+        paragraphs: [
+          "Why is my lab score different from the real-user data? Lab tests simulate one device and connection, while real-user data reflects everyone who actually visits. Use the real-user data to judge where you stand and the lab test to find causes.",
+          "Do I need a perfect score of 100? No. Aim to pass all three Core Web Vitals for real visitors. Chasing a perfect lab score can waste time.",
+          "How long until Search Console shows improvements? Real-user data is collected over about 28 days, so allow a few weeks after fixes go live.",
+          "Does hosting matter? Yes. Slow servers delay everything else, so quality hosting and a CDN are often the easiest early wins.",
         ],
       },
     ],
