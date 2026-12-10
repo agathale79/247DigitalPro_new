@@ -166,7 +166,7 @@ export default function PortfolioPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4 md:gap-8">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8">
             {portfolioProjects.map((project, index) => (
               <PortfolioCard key={project.title} project={project} index={index} />
             ))}
