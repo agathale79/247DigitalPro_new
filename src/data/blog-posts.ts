@@ -34,6 +34,163 @@ export interface BlogPost extends BlogPostPreview {
 
 export const blogPosts: BlogPost[] = [
   {
+    title: "Local SEO for Service Businesses: How to Get Found by Customers Near You",
+    excerpt:
+      "A practical local SEO plan for contractors and service companies: Google Business Profile, reviews, service pages, local proof and the numbers that show it is working.",
+    category: "SEO",
+    date: "2026-12-10",
+    slug: "local-seo-service-businesses",
+    readTime: "9 min read",
+    gradient: BLOG_CARD_GRADIENT,
+    image: "/images/blog/Local SEO Guide.webp",
+    author: "247 Digital Pro Team",
+    seoTitle: "Local SEO for Service Businesses: A Guide",
+    seoDescription:
+      "How contractors and service businesses get found on Google Maps and in local search: Business Profile, reviews, service pages, citations and tracking.",
+    imageAlt:
+      "Illustration of a Google local search for plumber near me, showing a map with pins and three business listings with star ratings",
+    content: [
+      {
+        paragraphs: [
+          "When someone searches for a plumber, an electrician, a roofer or an awning installer, they are not browsing. They have a problem, they want it solved soon, and they usually call one of the first businesses they see. For a service company, those first results are often a map with three listings on top, and being one of those three can decide whether your phone rings this week.",
+          "That is what local SEO is: making your business easy for Google to understand, trust and show to people searching in your area. It is different from general SEO, which is mostly about pages competing for rankings anywhere. Local SEO is about being the obvious choice for a specific place and a specific service.",
+          "This guide walks through the practical steps in the order we would do them for a service business, plus how to tell whether it is working. You do not need a big budget to start. Most of the early wins come from doing the basics carefully and consistently.",
+        ],
+      },
+      {
+        heading: "How Google Decides Who Shows Up Locally",
+        paragraphs: [
+          "Google has said that local results are based mainly on three things. Knowing them makes every step below easier to prioritize.",
+        ],
+        list: [
+          "Relevance: how well your business matches what the person searched for. A complete profile and clear service pages help here.",
+          "Distance: how close your business is to the searcher, or to the area they named. You cannot change where you are, but you can be clear about where you work.",
+          "Prominence: how well known and trusted your business appears. Reviews, mentions around the web and the quality of your website all feed into this.",
+        ],
+      },
+      {
+        heading: "Step 1: Claim and Complete Your Google Business Profile",
+        paragraphs: [
+          "Your Google Business Profile is the single most important local SEO asset you have. It is the listing that appears on Google Maps and in the local results, and it is free. If you have not claimed and verified it, start there.",
+          "Then fill in everything, not just the minimum. Incomplete profiles lose out to complete ones, and the details are what customers use to choose between you and the next listing.",
+        ],
+        list: [
+          "Business name: use your real, everyday business name exactly as it appears on your signs and invoices. Adding keywords to the name can get a listing suspended.",
+          "Categories: pick the most accurate primary category, then add secondary ones for the other services you offer.",
+          "Service areas and hours: list the towns you actually serve and keep your hours current, including holidays.",
+          "Services and description: add each service you offer with a short plain description of what it includes.",
+          "Photos: upload real photos of your team, your vehicles and finished jobs. Add new ones regularly.",
+          "Posts and updates: share offers, seasonal tips or recent projects so the profile does not look abandoned.",
+        ],
+      },
+      {
+        heading: "Step 2: Get Reviews and Respond to Them",
+        paragraphs: [
+          "Reviews are a large part of prominence, and they are also what a customer reads before deciding to call. A business with a steady flow of recent, genuine reviews usually beats one with a few old ones, even if the older business is better in other ways.",
+          "The most reliable way to get reviews is simply to ask at the right moment, right after a job is finished and the customer is happy. Make it easy by sending a direct link to your review form by text or email.",
+        ],
+        list: [
+          "Ask every happy customer: build it into your job completion routine so it does not depend on anyone remembering.",
+          "Send the direct link: fewer steps means more reviews.",
+          "Reply to every review: thank people by name and mention the work. It shows future customers that someone is paying attention.",
+          "Handle bad reviews calmly: respond politely, offer to fix the issue offline and never argue in public.",
+          "Never buy or fake reviews: it breaks Google's rules and customers can usually tell.",
+        ],
+      },
+      {
+        heading: "Step 3: Keep Your Name, Address and Phone Consistent",
+        paragraphs: [
+          "Google compares the details it finds about your business across the web. If your name, address and phone number are written one way on your website, another way on Facebook and a third way in an old directory, it becomes harder for Google to be confident that they all describe the same company.",
+          "Pick one exact format and use it everywhere: your website footer and contact page, your Business Profile, social profiles and the main directories that matter in your industry. Fix old listings with a former address or an old phone number first, since those cause the most confusion. If you recently changed your number, this is the time to update it everywhere.",
+        ],
+      },
+      {
+        heading: "Step 4: Build a Page for Each Service and Each Area",
+        paragraphs: [
+          "A single services page that lists everything you do rarely ranks well for any one thing. Google and customers both prefer a focused page that answers a specific question, such as emergency drain cleaning in a particular town.",
+          "Create one page for each main service, and where it makes sense, a page for each major area you serve. Each page should be genuinely useful, not a copy of the others with the town name swapped.",
+        ],
+        list: [
+          "A clear heading: say the service and the place in plain words.",
+          "What is included: describe the work, the process and what the customer can expect.",
+          "Real local detail: mention neighborhoods, common problems in the area and jobs you have done there.",
+          "Proof: add photos, reviews and a short project example.",
+          "A clear next step: a visible phone number and a simple quote request form.",
+        ],
+      },
+      {
+        heading: "Step 5: Show Local Proof on Your Website",
+        paragraphs: [
+          "Prominence is not only about what other sites say about you. Your own site should make it obvious that you are a real business that does real work nearby. Photos of actual jobs, short case studies, testimonials with first names and towns, and a page about who you are and how long you have been in business all help visitors trust you, which is what turns a search into a call.",
+          "These pages also give Google more evidence to work with. A site that shows real projects in real places is easier to rank for those places than a generic one.",
+        ],
+      },
+      {
+        heading: "Step 6: Earn Local Links and Mentions",
+        paragraphs: [
+          "Links from other local websites are a strong signal that your business is established in the community. You do not need hundreds of them. A handful of relevant ones is often enough to make a difference.",
+        ],
+        list: [
+          "Local organizations: chambers of commerce, trade associations and business groups usually list their members.",
+          "Sponsorships and events: a youth team, a charity event or a local fair often comes with a mention on the organizer's site.",
+          "Suppliers and partners: manufacturers and suppliers sometimes list approved installers or dealers.",
+          "Local news and blogs: a useful tip, a project story or a community contribution can earn coverage.",
+        ],
+      },
+      {
+        heading: "Step 7: Make It Easy to Call or Book",
+        paragraphs: [
+          "Most local searches happen on a phone, often in a hurry. If your site loads slowly, hides the phone number or makes someone fill out a long form before they can reach you, the visitor will go back and call the next result.",
+          "Put a tap-to-call number at the top of every page, keep forms short and make sure the site loads quickly on mobile. Ranking higher only helps if the page then makes it easy to take the next step.",
+        ],
+      },
+      {
+        heading: "How to Tell Whether Local SEO Is Working",
+        paragraphs: [
+          "Rankings in the map results can look different from one person and one street to the next, so do not rely on a single check. Track the actions that actually bring in business, and look at them month over month.",
+        ],
+        list: [
+          "Calls: the number of calls from your Business Profile and from your website.",
+          "Direction requests: a strong sign that people are planning to visit.",
+          "Website clicks: visits that start from your profile.",
+          "Form submissions: quote requests and booking forms from local pages.",
+          "Reviews: how many new ones you earn each month and your average rating.",
+          "Search Console: the queries and pages that bring local visitors to your site.",
+        ],
+      },
+      {
+        heading: "Common Local SEO Mistakes",
+        paragraphs: [
+          "Most of the trouble we see is not advanced. It is the basics left half finished.",
+        ],
+        list: [
+          "An unclaimed or unverified profile: someone else, or nobody, controls what customers see.",
+          "Stuffing keywords into the business name: it can lead to a suspended listing.",
+          "Inconsistent contact details: old numbers and addresses linger and confuse both customers and Google.",
+          "One page for every service and town: it ranks for none of them well.",
+          "Ignoring reviews: unanswered feedback, good or bad, looks like neglect.",
+          "Setting it up once and walking away: local SEO rewards steady, ongoing effort.",
+        ],
+      },
+      {
+        heading: "Common Questions",
+        paragraphs: [
+          "How long does local SEO take? Profile fixes and new reviews can start helping within weeks, while service pages and links usually take a few months to show clearly. Competitive areas take longer.",
+          "Do I need a physical storefront? Not always. Many service businesses work from a base and travel to customers, and Google allows service area businesses. The rules for how you list your address are specific, so read them before you set up the profile.",
+          "Is local SEO worth it if I already get referrals? Yes. Referrals are valuable but hard to scale, and people who are referred to you still search for you before they call. A strong local presence supports both.",
+          "Can I do this myself? The basics, such as claiming your profile, asking for reviews and fixing contact details, are well within reach for most owners. A specialist helps most with the service pages, links and tracking.",
+        ],
+      },
+      {
+        heading: "Where to Start",
+        paragraphs: [
+          "If this feels like a lot, begin with the three things that move the needle fastest: complete your Google Business Profile, set up a simple routine to ask every happy customer for a review, and make your phone number and address identical everywhere. After that, add service pages one at a time, starting with the work you most want more of.",
+          "If you would like help turning this into a plan for your business, our team builds local SEO and lead generation systems for service companies. Book a strategy call and we will look at where you stand today.",
+        ],
+      },
+    ],
+  },
+  {
     title:
       "Job Costing Software for Contractors: Inside the Production Board We Built to Kill Spreadsheet Chaos",
     excerpt:
