@@ -30,6 +30,8 @@ export function BlogCard({
     month: "short",
     day: "numeric",
     year: "numeric",
+    // Post dates are plain calendar dates; avoid shifting them by time zone.
+    timeZone: "UTC",
   });
 
   return (
