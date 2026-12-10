@@ -57,6 +57,7 @@ export const portfolioProjects: PortfolioProject[] = [
     metric: "56",
     metricLabel: "B2B Leads at $14.38 Each",
     tags: ["Google Ads", "B2B Leads", "Manufacturing"],
+    image: "/images/portfolio/onvio.jpg",
     href: "/case-studies/onvio/index.html",
     staticPage: true,
     accent: "#1e3a5f",
