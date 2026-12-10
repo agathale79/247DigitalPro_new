@@ -48,26 +48,28 @@ export async function generateMetadata({
 
   const url = `${blogUrl}${post.slug}/`;
   const image = absoluteImage(post.image);
+  const seoTitle = post.seoTitle ?? post.title;
+  const seoDescription = post.seoDescription ?? post.excerpt;
 
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: seoTitle,
+    description: seoDescription,
     alternates: { canonical: url },
     openGraph: {
       type: "article",
-      title: post.title,
-      description: post.excerpt,
+      title: seoTitle,
+      description: seoDescription,
       url,
       siteName: siteConfig.name,
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       authors: [post.author],
-      images: image ? [{ url: image, alt: post.title }] : undefined,
+      images: image ? [{ url: image, alt: post.imageAlt ?? post.title }] : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
-      description: post.excerpt,
+      title: seoTitle,
+      description: seoDescription,
       images: image ? [image] : undefined,
     },
   };
@@ -99,7 +101,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       headline: post.title,
-      description: post.excerpt,
+      description: post.seoDescription ?? post.excerpt,
       image: image ? [image] : undefined,
       datePublished: post.date,
       dateModified: post.updated ?? post.date,
@@ -192,7 +194,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-2xl border border-border bg-linear-to-br from-mid-mint to-deep-mint">
               <Image
                 src={post.image}
-                alt={post.title}
+                alt={post.imageAlt ?? post.title}
                 fill
                 priority
                 className="object-cover object-center"

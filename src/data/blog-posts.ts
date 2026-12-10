@@ -21,6 +21,12 @@ export interface BlogPost extends BlogPostPreview {
   author: string;
   /** ISO date (YYYY-MM-DD) of the last meaningful edit. Defaults to `date`. */
   updated?: string;
+  /** Search-result title (aim for 43 characters or fewer; the site name is added). Defaults to `title`. */
+  seoTitle?: string;
+  /** Meta description for search results and link previews (about 120-155 characters). Defaults to `excerpt`. */
+  seoDescription?: string;
+  /** Text description of the cover image for screen readers and image search. Defaults to `title`. */
+  imageAlt?: string;
   content: BlogSection[];
 }
 
@@ -37,6 +43,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/Automation-systems.gif",
     author: "247 Digital Pro Team",
+    seoTitle: "Job Costing Software for Contractors",
+    seoDescription:
+      "See how a custom Production Board gives contractors real-time job costing, scheduling and per-job profit tracking, replacing spreadsheet chaos.",
+    imageAlt: "Gears and business icons on a digital screen representing job management and costing software",
     content: [
       {
         paragraphs: [
@@ -107,6 +117,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/How AI Is Revolutionizing.webp",
     author: "247 Digital Pro Team",
+    seoTitle: "How AI Is Changing Digital Marketing",
+    seoDescription:
+      "See how AI is changing audience targeting, content creation and campaign optimization in 2026, and what marketing teams should do this quarter.",
+    imageAlt: "Robot with a glowing brain graphic representing artificial intelligence in digital marketing",
     content: [
       {
         paragraphs: [
@@ -148,6 +162,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/10 SEO Strategies.webp",
     author: "247 Digital Pro Team",
+    seoTitle: "SEO Strategies That Drive Organic Growth",
+    seoDescription:
+      "Fix technical foundations, match search intent and build topical authority. SEO strategies that deliver compounding organic traffic growth.",
+    imageAlt: "Person searching on Google with a laptop, illustrating search engine optimization",
     content: [
       {
         paragraphs: [
@@ -230,6 +248,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Why Your Business (1).webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Why You Need Measurable Marketing Systems",
+    seoDescription:
+      "Disconnected tactics cost deals. Learn how to define your key metrics and connect your tools so every marketing effort ties to leads and revenue.",
+    imageAlt: "Marketing team reviewing funnel, attribution and customer journey reports around a table",
     content: [
       {
         paragraphs: [
@@ -263,6 +285,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Social Media ROI.webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Social Media ROI: Metrics That Matter",
+    seoDescription:
+      "Likes don't pay the bills. Learn which social media metrics prove ROI: engagement quality, conversion paths and proper attribution.",
+    imageAlt: "Hand holding a phone that shows a social media engagement dashboard with likes, comments and shares",
     content: [
       {
         paragraphs: [
@@ -295,6 +321,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Content Marketing Playbook (1).webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Content Marketing for Service Businesses",
+    seoDescription:
+      "A practical content marketing playbook for service businesses: map content to the buyer journey and turn proof into case studies and assets.",
+    imageAlt: "Woman planning a content strategy and calendar with sticky notes while drafting a blog post",
     content: [
       {
         paragraphs: [
@@ -327,6 +357,10 @@ export const blogPosts: BlogPost[] = [
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/Web Performance Core (1).webp",
     author: "247 Digital Pro Team",
+    seoTitle: "Core Web Vitals Explained: LCP, INP, CLS",
+    seoDescription:
+      "LCP, INP and CLS explained in plain English, with practical fixes to speed up your site and improve rankings, conversions and user experience.",
+    imageAlt: "Dark monitor showing website performance metrics and code",
     content: [
       {
         paragraphs: [
