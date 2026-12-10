@@ -15,6 +15,8 @@ export interface BlogPostPreview {
 export interface BlogSection {
   heading?: string;
   paragraphs: string[];
+  /** Optional bullet list shown after the paragraphs. "Label: text" items get a bold label. */
+  list?: string[];
 }
 
 export interface BlogPost extends BlogPostPreview {
@@ -158,10 +160,11 @@ export const blogPosts: BlogPost[] = [
     category: "SEO",
     date: "2026-05-05",
     slug: "seo-strategies-drive-growth",
-    readTime: "2 min read",
+    readTime: "9 min read",
     gradient: BLOG_CARD_GRADIENT,
     image: "/images/blog/10 SEO Strategies.webp",
     author: "247 Digital Pro Team",
+    updated: "2026-12-09",
     seoTitle: "10 SEO Strategies That Drive Organic Growth",
     seoDescription:
       "Ten SEO strategies that work: keywords, quality content, on-page SEO, speed, backlinks, local SEO, mobile, internal links, AEO and tracking.",
@@ -169,68 +172,136 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         paragraphs: [
-          "SEO in 2026 rewards sites that solve real problems clearly - not pages stuffed with keywords. Search engines and AI answer engines both favor depth, structure, and trust signals over tricks.",
-          "These ten strategies focus on fundamentals that compound: technical health, intent-matched content, and authority that earns links and citations over time.",
+          "Search has changed, but the basics have not. Google and AI answer engines still reward websites that answer real questions clearly, load quickly, and earn trust from other sites and from customers. Tricks come and go, while these fundamentals compound month after month.",
+          "Below are ten strategies that make up the foundation of a healthy SEO program. You do not need to do all ten at once. Start with the ones your website is weakest on, work down the list, and keep measuring as you go.",
         ],
       },
       {
         heading: "1. Target the Right Keywords",
         paragraphs: [
           "Research relevant keywords your ideal customers are searching for and focus on search intent.",
+          "Keyword research decides whether everything else you do reaches anyone. The goal is not the biggest search volume. It is the right match between what your ideal customer types into Google and what your business actually sells.",
+          "Start with your services and the problems you solve, then look at the words customers use, not the words you use internally. A homeowner searches for \"kitchen remodel cost\", not \"residential renovation solutions\". Google Search Console, autocomplete suggestions and the \"People also ask\" boxes all show real phrases and related questions.",
+          "Then sort each keyword by search intent: informational (learning), commercial (comparing options), transactional (ready to buy) and local (a city name or \"near me\"). Match each one to the right page type, such as a guide, a service page or a location page, and give every page one main keyword so your own pages do not compete with each other.",
+          "A simple way to prioritize your list:",
+        ],
+        list: [
+          "Relevance: would this searcher be a good customer for you?",
+          "Intent: does the phrase show they are ready to act?",
+          "Difficulty: can your site realistically compete for it today?",
+          "Volume: do enough people search it to make the effort worthwhile?",
         ],
       },
       {
         heading: "2. Create High-Quality Content",
         paragraphs: [
           "Publish valuable, informative, and engaging content that answers your audience's questions.",
+          "Quality content does three things: it answers the question completely, it shows real experience, and it makes the next step obvious. Google's guidance on helpful content looks for experience, expertise, authoritativeness and trust, often shortened to E-E-A-T.",
+          "Write for a person first. Use plain language, short paragraphs and clear subheadings. Add examples, photos of your real work, numbers from your own projects and the names of the people behind the advice. Generic articles that repeat what ten other sites already say rarely earn rankings.",
+          "Keep your content current. Review your most important pages every few months, update prices, dates and screenshots, and remove anything out of date. A short, accurate page beats a long, padded one.",
+          "Before you publish, check that the page:",
+        ],
+        list: [
+          "Answers the main question in the first few paragraphs.",
+          "Includes something only your business can offer, such as a case study, a process or original photos.",
+          "Ends with a clear next step, such as a call, a form or a related guide.",
         ],
       },
       {
         heading: "3. Optimize On-Page SEO",
         paragraphs: [
           "Improve title tags, meta descriptions, headings, URLs, and image alt text.",
+          "On-page SEO is how you tell search engines and visitors what each page is about. The main elements are simple, and most take only minutes to fix.",
+          "Every page should have its own unique title and description. Missing or duplicated ones are among the most common issues found in site audits.",
+        ],
+        list: [
+          "Title tag: put the main keyword near the front and keep it to about 50 to 60 characters so it is not cut off in results. Write it like a headline a person would want to click.",
+          "Meta description: not a direct ranking factor, but it shapes whether people click. Write one clear, specific sentence of about 150 characters with a reason to visit.",
+          "Headings: use one H1 that matches the page topic, then H2 and H3 headings that break the content into logical sections.",
+          "URLs: keep them short, readable and descriptive, such as /services/seo/ rather than /page?id=482.",
+          "Image alt text: describe what the image shows in a natural phrase. It helps accessibility and image search.",
         ],
       },
       {
         heading: "4. Improve Website Speed",
         paragraphs: [
           "Optimize images, reduce unnecessary scripts, and improve loading times for a better user experience.",
+          "Speed affects both rankings and revenue, because slow pages lose visitors before they read a word. Google measures real-user experience with three Core Web Vitals: Largest Contentful Paint for loading (aim for 2.5 seconds or less), Interaction to Next Paint for responsiveness (200 milliseconds or less) and Cumulative Layout Shift for visual stability (0.1 or less).",
+          "The biggest wins are usually the least glamorous. Compress and resize images, use modern formats such as WebP or AVIF, lazy-load images below the fold, remove plugins and scripts you no longer use, and serve your site from a fast host or a content delivery network (CDN).",
+          "Test with Google PageSpeed Insights and the Core Web Vitals report in Search Console. Fix your slowest and most visited pages first, then retest after each change.",
         ],
       },
       {
         heading: "5. Build Quality Backlinks",
         paragraphs: [
           "Earn links from trusted, relevant websites to strengthen your domain authority.",
+          "A backlink is a link from another website to yours. Search engines treat links from trusted, relevant sites as a vote of confidence, so one link from a respected industry site can be worth more than dozens from low-quality directories.",
+          "Earn links by being worth linking to. Publish original data or a genuinely useful guide, share case studies, partner with suppliers and local organizations, get listed in trusted industry and chamber of commerce directories, contribute expert comments or articles to publications your customers read, and ask clients and partners who already mention you to include a link.",
+          "Avoid shortcuts. Buying links or joining link exchange schemes breaks Google's spam policies and can lead to lower rankings. Slow and relevant beats fast and risky.",
         ],
       },
       {
         heading: "6. Focus on Local SEO",
         paragraphs: [
           "Optimize your Google Business Profile, collect customer reviews, and maintain consistent business information.",
+          "If you serve customers in a specific area, local SEO is often the fastest route to new leads. Many local searches show a map pack of three businesses above the regular results, and your Google Business Profile is a major factor in whether you appear there.",
+          "Reviews matter twice: they influence how you rank and they influence whether a person chooses you. A steady flow of recent, honest reviews is worth more than a burst of them once a year. Here is a local SEO checklist:",
+        ],
+        list: [
+          "Claim and fully complete your Google Business Profile, with accurate categories, services, hours, photos and a description.",
+          "Keep your business name, address and phone number identical on your website, directories and social profiles.",
+          "Ask every happy customer for a review, and reply to all reviews, good and bad.",
+          "Create a page for each service area you genuinely serve, with unique content rather than copied text.",
+          "Add local business schema markup to your website so search engines can read your details.",
         ],
       },
       {
         heading: "7. Optimize for Mobile Devices",
         paragraphs: [
           "Ensure your website is responsive, easy to navigate, and user-friendly on smartphones.",
+          "Google uses the mobile version of your website for indexing and ranking, known as mobile-first indexing, and most local and service searches happen on phones. If your site is hard to use on a small screen, it is hard to rank and hard to convert.",
+          "A responsive design is the starting point. Then test the real experience on real phones: text should be readable without zooming, buttons large enough to tap with a thumb, menus easy to open and forms short. Avoid pop-ups that cover the content, because intrusive interstitials frustrate visitors and can hurt rankings.",
+          "Make sure the same content, headings and structured data appear on the mobile version as on desktop, since the mobile version is the one Google reads first.",
         ],
       },
       {
         heading: "8. Use Internal Linking",
         paragraphs: [
           "Connect related pages and blog posts to help visitors and search engines discover your content.",
+          "Internal links connect your pages to each other. They help visitors find related information, and they help search engines discover pages and understand how your content fits together.",
+          "Build topic clusters: one strong pillar page on a broad subject, supported by detailed articles on related questions, each linking back to the pillar and to each other. Use descriptive anchor text such as \"local SEO checklist\" instead of \"click here\".",
+          "Link from your most visited pages to your most important service pages, and make sure no valuable page is an orphan with no links pointing to it. Review your links whenever you publish something new, and fix any that are broken.",
         ],
       },
       {
         heading: "9. Optimize for AI Search (AEO)",
         paragraphs: [
           "Structure content with clear answers, FAQs, and authoritative information to improve visibility in AI-powered search results.",
+          "More people now get answers from AI-powered search results and chat assistants. Answer engine optimization (AEO) is the practice of making your content easy for these systems to understand, trust and quote.",
+          "The good news is that AEO and traditional SEO overlap heavily. Content that is accurate, well organized and trusted tends to perform well in both. These habits help:",
+        ],
+        list: [
+          "Lead with the answer: give a clear, direct answer in the first one or two sentences under a question-style heading, then add detail.",
+          "FAQs: add a section that mirrors the way your customers actually ask questions.",
+          "Authority: name the author, include credentials and cite reliable sources.",
+          "Structure: use short paragraphs, lists and tables that are easy to extract.",
+          "Structured data: add schema markup so machines can read details about your business, services and articles.",
         ],
       },
       {
         heading: "10. Track, Analyze & Improve",
         paragraphs: [
           "Monitor organic traffic, keyword rankings, clicks, and conversions using Google Analytics 4 and Google Search Console.",
+          "SEO is not a one-time project. Measure your results so you know what is working and where to invest next.",
+          "Use two free tools together. Google Search Console shows how you appear in search: impressions, clicks, average position, the queries people use and any indexing or technical problems. Google Analytics 4 shows what visitors do after they arrive: which pages they view, how long they engage, and which actions turn into leads or sales, once you set them up as key events.",
+          "Review your numbers every month. Look at which pages gained or lost traffic, which queries are close to page one, and which pages get clicks but few enquiries. Then improve the titles, content and links on those pages. Small, steady updates compound over time.",
+        ],
+      },
+      {
+        heading: "Where to Start",
+        paragraphs: [
+          "If ten strategies feels like a lot, begin with a simple 30-day plan. In week one, fix your page titles, descriptions and any obvious technical problems. In week two, claim and complete your Google Business Profile and set up Search Console and Analytics 4. In weeks three and four, improve one key service page and publish one genuinely helpful article, then link the two together.",
+          "Then repeat, one improvement at a time. If you would like an expert review of where your website stands today, book a free strategy call with our team and we will point you to the biggest opportunities.",
         ],
       },
     ],

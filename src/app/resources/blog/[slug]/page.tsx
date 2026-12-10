@@ -250,6 +250,29 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                             {paragraph}
                           </p>
                         ))}
+                        {section.list && (
+                          <ul className="space-y-2.5 pl-6 text-[1.0625rem] leading-[1.75] text-ink marker:text-primary list-disc">
+                            {section.list.map((item, k) => {
+                              // "Label: text" items get a bold label.
+                              const split = item.indexOf(": ");
+                              const hasLabel = split > 0 && split <= 40;
+                              return (
+                                <li key={k}>
+                                  {hasLabel ? (
+                                    <>
+                                      <strong className="font-semibold text-wordmark">
+                                        {item.slice(0, split + 1)}
+                                      </strong>
+                                      {item.slice(split + 1)}
+                                    </>
+                                  ) : (
+                                    item
+                                  )}
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        )}
                       </div>
                     </section>
 
