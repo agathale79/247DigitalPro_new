@@ -6,7 +6,7 @@ export const serviceHeroImages = {
   "social-media": "/images/Social-media-management.gif",
   "digital-marketing": "/images/Paid-advertising.gif",
   "content-marketing": "/images/Content-creation.gif",
-  "saas-solutions": "/images/Automation-systems.gif",
+  "saas-solutions": "/images/SaaS-solutions.webp",
   "ai-automation": "/images/Automation-systems.gif",
   "crm-systems": "/images/Performance-analytics.gif",
 } as const;
