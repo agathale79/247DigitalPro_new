@@ -61,6 +61,18 @@ export function ServicePageLayout({ slug }: ServicePageLayoutProps) {
                   icon={<ArrowRight className="h-4 w-4" />}
                 />
               </div>
+              {service.related ? (
+                <p className="mt-5 text-slate">
+                  {service.related.text}{" "}
+                  <Link
+                    href={service.related.href}
+                    className="inline-flex min-h-11 items-center gap-1 font-semibold text-primary underline underline-offset-4"
+                  >
+                    {service.related.linkLabel}
+                    <ArrowRight className="h-4 w-4" aria-hidden />
+                  </Link>
+                </p>
+              ) : null}
             </div>
 
             <div className="flex flex-col gap-4">

@@ -473,6 +473,11 @@ export const serviceDetails: ServiceDetail[] = [
     description:
       "Custom CRM solutions that streamline sales pipelines, client management, and team collaboration - tailored to how your business actually works.",
     href: "/services/crm-systems",
+    related: {
+      text: "Need something ready to use?",
+      linkLabel: "See JobFlow",
+      href: "/products/jobflow/",
+    },
     icon: Users,
     heroImage: getServiceHeroImage("crm-systems"),
     accent: "#2d6ab5",

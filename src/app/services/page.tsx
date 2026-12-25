@@ -10,7 +10,7 @@ import { serviceHeroImages } from "@/data/service-images";
 export const metadata: Metadata = {
   title: "Digital Marketing Services",
   description:
-    "Brand strategy, website design, SEO, Meta Ads, Google Ads and content for entrepreneurs, experts and service businesses.",
+    "Brand strategy, websites, SEO, ads, content, SaaS, AI automation and CRM for entrepreneurs, experts and service businesses.",
 };
 
 const services = [
@@ -61,6 +61,30 @@ const services = [
       "Content that builds authority plus AEO/GEO for AI-generated answers and results.",
     image: serviceHeroImages["content-marketing"],
     href: "/services/content-marketing",
+  },
+  {
+    title: "SaaS Solutions",
+    subtitle: "Product Engineering",
+    description:
+      "SaaS, CRM and custom platforms, from discovery and design to build and launch.",
+    image: serviceHeroImages["saas-solutions"],
+    href: "/services/saas-solutions",
+  },
+  {
+    title: "AI & Automation",
+    subtitle: "Intelligent Workflows",
+    description:
+      "AI assistants, WhatsApp integration and workflows that cut repetitive work.",
+    image: serviceHeroImages["ai-automation"],
+    href: "/services/ai-automation",
+  },
+  {
+    title: "CRM Systems",
+    subtitle: "Client Management",
+    description:
+      "Custom CRM setups for sales pipelines, client management and team collaboration.",
+    image: serviceHeroImages["crm-systems"],
+    href: "/services/crm-systems",
   },
 ] as const;
 

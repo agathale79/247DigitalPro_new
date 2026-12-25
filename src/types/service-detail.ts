@@ -34,4 +34,6 @@ export interface ServiceDetail {
   heroGradient: string;
   stats: ServiceStat[];
   panels: ServicePanel[];
+  /** Optional pointer to a related ready-made product */
+  related?: { text: string; linkLabel: string; href: string };
 }
