@@ -6,7 +6,7 @@ import {
   ProductEcosystem,
   WorkflowProcess,
   PortfolioShowcase,
-  TestimonialsSection,
+  JobFlowVideoSection,
   BlogPreview,
   CTASection,
   IntroAnimation,
@@ -41,7 +41,7 @@ export default function Home() {
       <SectionSeparator />
       <PortfolioShowcase />
       <SectionSeparator />
-      <TestimonialsSection />
+      <JobFlowVideoSection />
       <SectionSeparator />
       <BlogPreview />
       <SectionSeparator />

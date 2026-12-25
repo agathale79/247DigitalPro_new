@@ -8,7 +8,7 @@ export { ProductEcosystem } from "./ProductEcosystem";
 export { WorkflowProcess } from "./WorkflowProcess";
 export { ProcessSteps } from "@/components/sections/shared/ProcessSteps";
 export { PortfolioShowcase } from "./PortfolioShowcase";
-export { TestimonialsSection } from "./TestimonialsSection";
+export { JobFlowVideoSection } from "./JobFlowVideoSection";
 export { BlogPreview } from "./BlogPreview";
 export { CTASection } from "./CTASection";
 export { IntroAnimation } from "./IntroAnimation";

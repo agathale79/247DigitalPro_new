@@ -98,6 +98,7 @@ export const brandServiceOptions = [
 export const brandProcessSteps = [
   {
     title: "Audit",
+    short: "Find your best growth chances.",
     description:
       "We baseline your channels, funnel, and performance - identifying the highest-impact growth opportunities.",
     bg: "#1e5a98",
@@ -109,6 +110,7 @@ export const brandProcessSteps = [
   },
   {
     title: "Strategy",
+    short: "A clear 90-day roadmap.",
     description:
       "A clear 90-day roadmap with qualified-lead targets, channel mix, and accountability built in.",
     bg: "#1a9e80",
@@ -120,6 +122,7 @@ export const brandProcessSteps = [
   },
   {
     title: "Creative",
+    short: "Messaging, pages and ads.",
     description:
       "Messaging, landing experiences, and ad creative aligned to conversion - not vanity metrics.",
     bg: "#2d6ab5",
@@ -131,6 +134,7 @@ export const brandProcessSteps = [
   },
   {
     title: "Launch",
+    short: "Go live with tracking in place.",
     description:
       "Campaigns, SEO, and content go live with tracking, attribution, and dashboards your team can use.",
     bg: "#0d1f3c",
@@ -142,6 +146,7 @@ export const brandProcessSteps = [
   },
   {
     title: "Optimize",
+    short: "Weekly reviews to cut waste.",
     description:
       "Weekly performance reviews - we double down on winners and cut waste with real data.",
     bg: "#d1f5ee",
@@ -153,6 +158,7 @@ export const brandProcessSteps = [
   },
   {
     title: "Scale",
+    short: "Grow what works.",
     description:
       "Expand proven channels, add AEO/GEO visibility, and compound growth across the funnel.",
     bg: "#d6e8f8",
@@ -164,6 +170,7 @@ export const brandProcessSteps = [
   },
   {
     title: "Report",
+    short: "Monthly results on leads and ROI.",
     description:
       "Executive-ready reporting on leads, revenue, and ROI - clarity for leadership every month.",
     bg: "#1e5a98",
