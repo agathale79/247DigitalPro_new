@@ -22,7 +22,6 @@ const footerNav = [
     links: [
       { label: "About Us", href: "/about" },
       { label: "Portfolio", href: "/portfolio" },
-      { label: "Testimonials", href: "/testimonials" },
       { label: "Contact", href: "/contact" },
     ],
   },

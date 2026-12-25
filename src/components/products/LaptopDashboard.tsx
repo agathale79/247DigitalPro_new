@@ -82,7 +82,7 @@ const weeks = [
 const weekColors = ["bg-deep-navy", "bg-[#f5a53b]", "bg-[#6ea8fe]"];
 const weekLegend = ["Website form", "Referral", "Internal / phone"];
 
-function Dashboard() {
+export function Dashboard() {
   return (
     <div className="flex h-full w-full bg-[#f6f8fb] text-[11px] leading-tight text-ink">
       {/* Sidebar */}
